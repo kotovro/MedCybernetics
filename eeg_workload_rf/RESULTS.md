@@ -1,5 +1,10 @@
 # Results: Random Forest on ds007262 v1.1.0 (EEG-only)
 
+> These tables are the pre-QC `all18` baseline.  Subject/epoch QC and the
+> `soft15` / `strict13` / `strict13_amp` retraining results are in
+> [`results/QC_REPORT.md`](results/QC_REPORT.md).  The strict13 set matches
+> the paper’s 13-participant EEG set and does not improve the 7-class F1.
+
 ## Data and features
 
 | Item | Value |

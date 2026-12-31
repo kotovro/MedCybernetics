@@ -35,6 +35,10 @@ forest classifier").
 * **Data settings:** 6 s segments (one row per trial) and person × difficulty
   condition blocks (all kept trials of one difficulty averaged per person;
   126 rows).
+* **QC:** nested sets `all18`, `soft15` and `strict13`; `strict13` is the
+  13-participant EEG set from the benchmark paper.  An additional
+  `strict13_amp` sensitivity removes trials with peak-to-peak >1000 µV.
+  Full details and retrained F1 numbers: [`results/QC_REPORT.md`](results/QC_REPORT.md).
 
 ## Results (macro-F1)
 
@@ -53,6 +57,15 @@ about 0.14).  The observed F1 is only slightly above chance: the expected
 result for a small, noisy, seven-level mental-load dataset with only 18
 participants.  The strongest segment model is a `gini` forest using all
 features; differences between split criteria are small.
+
+QC was run after the initial `all18` baseline: event-integrity and dropout
+rules give `soft15`; additionally requiring no rejected main trial gives
+`strict13`, which exactly matches the paper’s 13-participant EEG set.
+QC does not rescue the 7-class F1 (best strict13 mean-fold macro-F1 0.151 on
+segments and 0.156 on condition blocks; amplitude-filtered strict13 reaches
+0.169 / 0.161 for segments but 0.125 / 0.102 for blocks).  See
+[`results/QC_REPORT.md`](results/QC_REPORT.md) and
+[`results/rf_best_by_qc.csv`](results/rf_best_by_qc.csv).
 
 ## Why "whole recordings" is condition-block aggregation here
 
@@ -75,8 +88,10 @@ From the `eeg_workload_rf/` directory:
 python -m pip install -r requirements.txt
 python download_dataset.py --out data/ds007262
 python preprocess.py --bids-root data/ds007262 --out artifacts/preprocessed
-python train_random_forest.py --out results --n-estimators 300
+python qc.py --preprocessed artifacts/preprocessed
+python train_random_forest.py --out results --n-estimators 300 --subject-set all18
 python -m nbconvert --to notebook --execute --inplace notebooks/random_forest_experiments.ipynb
+python compare_qc.py --out results
 ```
 
 The notebook is executable and contains separate cells for the `gini`,
@@ -90,22 +105,27 @@ information gain), so they give identical fits.
 |---|---|
 | `download_dataset.py` | S3 download of the EEG-only ds007262 v1.1.0 subset |
 | `preprocess.py` | CLI wrapper for cleaning/epoching/features |
+| `qc.py` | Subject/epoch QC, nested QC sets and filtered training tables |
 | `train_random_forest.py` | Full six-configuration, two-dataset, two-CV benchmark |
+| `compare_qc.py` | Compare all18/soft15/strict13/strict13_amp model results |
 | `eeg_rf/trials.py` | v1.1.0 event parsing and trial table |
 | `eeg_rf/preprocessing.py` | EEG cleaning, baseline, epochs, condition blocks |
 | `eeg_rf/features.py` | 153 upstream-compatible ROI features |
 | `eeg_rf/modeling.py` | leakage-safe GroupKFold/LOSO evaluation and metrics |
 | `notebooks/random_forest_experiments.ipynb` | Criterion-by-criterion notebook |
 | `results/` | Metrics, OOF predictions, confusion matrices, feature importances |
+| `results/QC_REPORT.md` | Subject/epoch QC, QC sets and QC-filtered model comparison |
 | `UPSTREAM_ADAPTATION.md` | Exact v1.0.6 → v1.1.0 changes and known caveats |
 
 ## Limitations
 
-* The benchmark paper's strict participant/modality QC was intentionally not
-  applied; this experiment uses all 18 released participants.  The upstream
-  Stage-1-style QC flags show `sub-006` and `sub-008` with duplicated
-  `started_arithmetic` markers and `sub-013` with high dropout p95.  These
-  flags are recorded in `artifacts/preprocessed/subject_qc.csv`.
+* The main table above uses all 18 released participants (`all18`).  QC sets
+  are provided separately (`soft15`, `strict13`); details:
+  `results/QC_REPORT.md`.  The strict set excludes `sub-006` and `sub-008`
+  (duplicated `started_arithmetic` markers), `sub-013` (dropout p95 39.8 >
+  35), plus `sub-011` and `sub-020` (one/three rejected main trials).  Bad
+  channels were flagged and interpolated for 8 participants (12 channels in
+  total); none was excluded solely for bad channels.
 * No ICA, EOG correction, ASR/autoreject, amplitude-based epoch rejection or
   ECG/pupil processing is used.  The upstream optional ICA branch only targets
   ECG components and is disabled in the benchmark; it was not ported.

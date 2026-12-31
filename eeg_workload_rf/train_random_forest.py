@@ -71,6 +71,11 @@ def main() -> None:
     parser.add_argument("--n-estimators", type=int, default=300)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument(
+        "--subject-set",
+        default="all18",
+        help="Label recorded in output metadata (e.g. all18, soft15, strict13, strict13_amp).",
+    )
+    parser.add_argument(
         "--configs",
         nargs="*",
         default=None,
@@ -107,7 +112,7 @@ def main() -> None:
                     cv_name=cv_name,
                     n_splits=5,
                 )
-                metrics["subject_set"] = "all_released"
+                metrics["subject_set"] = args.subject_set
                 all_metrics.append(metrics)
                 all_predictions.extend(pred_rows)
                 print(
@@ -145,6 +150,7 @@ def main() -> None:
             "class_labels": LABEL_ORDER,
             "random_state": args.seed,
             "n_estimators": args.n_estimators,
+            "subject_set": args.subject_set,
         },
         "metrics": all_metrics,
     }

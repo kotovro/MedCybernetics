@@ -1,0 +1,17 @@
+dataset,cv,config,criterion,max_features,min_samples_leaf,class_weight,n_estimators,random_state,n_samples,n_subjects,n_features,n_folds,f1_macro_mean,f1_macro_std,f1_macro_pooled,f1_weighted_pooled,accuracy_pooled,balanced_accuracy_pooled,leakage_free_splits,subject_set
+condition_blocks,group_kfold,gini_all_features,gini,,1,none,300,42,126,18,153,5,0.165120,0.050040,0.214145,0.214145,0.238095,0.238095,True,all18
+condition_blocks,group_kfold,gini_sqrt,gini,sqrt,1,none,300,42,105,15,153,5,0.171322,0.063414,0.199392,0.199392,0.219048,0.219048,True,soft15
+condition_blocks,group_kfold,entropy_sqrt,entropy,sqrt,1,none,300,42,91,13,153,5,0.156065,0.133268,0.201750,0.201750,0.219780,0.219780,True,strict13
+condition_blocks,group_kfold,entropy_log2,entropy,log2,1,none,300,42,91,13,153,5,0.125537,0.081999,0.125839,0.125839,0.175824,0.175824,True,strict13_amp
+condition_blocks,loso,entropy_sqrt,entropy,sqrt,1,none,300,42,126,18,153,18,0.119803,0.108255,0.193562,0.193562,0.214286,0.214286,True,all18
+condition_blocks,loso,gini_all_features,gini,,1,none,300,42,105,15,153,15,0.130204,0.124340,0.210762,0.210762,0.228571,0.228571,True,soft15
+condition_blocks,loso,entropy_log2,entropy,log2,1,none,300,42,91,13,153,13,0.114312,0.095827,0.180317,0.180317,0.208791,0.208791,True,strict13
+condition_blocks,loso,entropy_log2,entropy,log2,1,none,300,42,91,13,153,13,0.102015,0.089001,0.156466,0.156466,0.186813,0.186813,True,strict13_amp
+segments,group_kfold,gini_all_features,gini,,1,none,300,42,1124,18,153,5,0.166458,0.026531,0.175031,0.174914,0.194840,0.195160,True,all18
+segments,group_kfold,gini_all_features,gini,,1,none,300,42,941,15,153,5,0.163862,0.022105,0.173186,0.173367,0.194474,0.194299,True,soft15
+segments,group_kfold,entropy_sqrt,entropy,sqrt,1,none,300,42,819,13,153,5,0.151050,0.048740,0.162541,0.162541,0.186813,0.186813,True,strict13
+segments,group_kfold,gini_balanced_subsample,gini,sqrt,1,balanced_subsample,300,42,795,13,153,5,0.169129,0.044871,0.176818,0.176483,0.197484,0.198137,True,strict13_amp
+segments,loso,gini_balanced_subsample,gini,sqrt,1,balanced_subsample,300,42,1124,18,153,18,0.157484,0.065277,0.180363,0.180189,0.195730,0.196175,True,all18
+segments,loso,gini_balanced_subsample,gini,sqrt,1,balanced_subsample,300,42,941,15,153,15,0.144618,0.063008,0.175314,0.175437,0.195537,0.195515,True,soft15
+segments,loso,gini_balanced_subsample,gini,sqrt,1,balanced_subsample,300,42,819,13,153,13,0.149142,0.066917,0.175912,0.175912,0.196581,0.196581,True,strict13
+segments,loso,entropy_sqrt,entropy,sqrt,1,none,300,42,795,13,153,13,0.161065,0.071278,0.185297,0.184826,0.200000,0.200795,True,strict13_amp

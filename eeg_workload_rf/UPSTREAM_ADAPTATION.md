@@ -60,14 +60,15 @@ correctness fix required for v1.1.0.  It is implemented in
 
 ## Differences / caveats relative to upstream
 
-1. **No multimodal QC or subject exclusion.** The paper's Stage 1 used
+1. **QC is a separate post-preprocessing step.** The paper's Stage 1 used
    marker counts, dropped-sample thresholds and pupil confidence.  This
-   EEG-only pipeline keeps all 18 released subjects and records flags:
-   * `sub-006`, `sub-008`: `started_arithmetic=2` (duplicated marker);
-   * `sub-013`: mean/p95 dropout flags (`dropped_main_p95>35`).
-   The upstream paper's final EEG set (13 participants) is not reproduced
-   exactly; the public configs and the paper's subset do not trivially match
-   for sub-011 and sub-020.
+   EEG-only package has no pupil/ECG data, but `qc.py` implements the
+   EEG-relevant event/dropout checks and an epoch-level amplitude report.
+   Its `strict13` set — soft QC plus no rejected main trial — reproduces the
+   paper's 13-participant EEG set (`all18` minus sub-006, sub-008, sub-011,
+   sub-013, sub-020).  The original `preprocess.py` deliberately keeps all
+   released subjects; QC filtering is explicit and produces separate
+   `features_*_qc13.csv`, `_qc15.csv` and `_qc13_amp.csv` tables.
 2. **Baseline anchor discrepancy.** Upstream Stage 1 computes HR baseline
    from `started_tutorial_artihmetic` + 60 s; upstream Stage 4 computes
    relative EEG features from a 60 s window before `started_arithmetic`.
