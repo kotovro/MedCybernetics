@@ -41,7 +41,7 @@ def prefetch_sources(recordings: list[datasets.Recording], workers: int) -> None
         print(f"  prefetching {len(nemar)} NEMAR zarr stores...", flush=True)
         def jobs_for(rec):
             store = NEMARZarrStore(rec.files["dataset_id"], rec.files["zarr_rel"], rec.files["group"])
-            return store.shard_jobs()
+            return store.shard_jobs(max_shards=rec.files.get("max_shards"))
         with ThreadPoolExecutor(max_workers=workers) as ex:
             jobs = [j for sub in ex.map(jobs_for, nemar) for j in sub]
         prefetch(jobs, workers=workers, label="nemar-zarr")
@@ -69,7 +69,7 @@ def load_recording(rec: datasets.Recording):
         return readers.read_eeglab_set(Path(rec.files["set"]), rec.files.get("channels"))
     if rec.kind == "nemar_zarr":
         store = NEMARZarrStore(rec.files["dataset_id"], rec.files["zarr_rel"], rec.files["group"])
-        return store.read()
+        return store.read(max_shards=rec.files.get("max_shards"))
     raise ValueError(f"unknown kind {rec.kind}")
 
 

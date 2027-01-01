@@ -1,0 +1,5 @@
+dataset,task_family,n_windows,n_subjects,n_recordings,mean_channels,license
+SAM40,arithmetic,720,40,120,32.0,CC-BY-4.0
+SAM40,imagery,720,40,120,32.0,CC-BY-4.0
+VisualImagery,imagery,660,22,22,32.0,CC-BY-4.0
+ds007262,arithmetic,1128,18,18,19.0,CC0-1.0

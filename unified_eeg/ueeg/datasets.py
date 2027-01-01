@@ -74,6 +74,7 @@ LICENSES = {
     "ds007262": "CC0-1.0",
     "EEGMAT": "ODC-BY-1.0",
     "ds007955": "CC0-1.0",
+    "VisualImagery": "CC-BY-4.0",
     "BNCI2015-004": "CC-BY-NC-ND-4.0",
 }
 
@@ -450,6 +451,91 @@ def ds007955_recordings(max_subjects: int | None = None) -> list[Recording]:
     return out
 
 
+# ---------------------------------------------------------------------------
+# Visual Imagery (NEMAR nm001384; Gao et al. 2026)
+# ---------------------------------------------------------------------------
+VISUAL_IMAGERY_TASK_CATEGORY = {
+    "avi": "animals",
+    "fvi": "figures",
+    "ovi": "objects",
+}
+
+
+def visual_imagery_recordings(
+    sessions: tuple[str, ...] = ("ses-01",),
+    tasks: tuple[str, ...] = ("avi", "fvi", "ovi"),
+    max_subjects: int | None = None,
+    max_trials_per_recording: int | None = None,
+    max_shards: int | None = None,
+) -> list[Recording]:
+    """Visual imagery trials from NEMAR ``nm001384``.
+
+    Every event is a 4 s imagery trial (no rest/motor).  The NEMAR signal
+    group is already anti-alias downsampled to 250 Hz; the common builder
+    resamples it further to 128 Hz.  One session per subject is enough to get
+    the 22 independent subjects needed by the mental-task dataset; both
+    sessions can be requested explicitly with ``sessions=('ses-01', 'ses-02')``.
+    """
+    index = _nemar_index("nm001384")
+    events = _nemar_events("nm001384")
+    out: list[Recording] = []
+    subjects_seen: set[str] = set()
+    for store in index["stores"]:
+        path = str(store.get("path", ""))
+        zarr_rel = str(store.get("zarr", ""))
+        m_sub = re.search(r"(sub-\d+)", path)
+        m_ses = re.search(r"(ses-\d+)", path)
+        m_task = re.search(r"task-([^_]+)", path)
+        if not (m_sub and m_ses and m_task):
+            continue
+        subject, session, task = m_sub.group(1), m_ses.group(1), m_task.group(1)
+        if session not in sessions or task not in tasks:
+            continue
+        if max_subjects is not None and subject not in subjects_seen and len(subjects_seen) >= max_subjects:
+            continue
+        subjects_seen.add(subject)
+        ev = events[events["store_path"] == zarr_rel].sort_values("onset_s")
+        if max_trials_per_recording is not None:
+            ev = ev.head(int(max_trials_per_recording))
+        if len(ev) == 0:
+            continue
+        group = store["groups"][0]["name"]
+        windows: list[Window] = []
+        for _, row in ev.iterrows():
+            onset = float(row["onset_s"])
+            duration = float(row.get("duration_s", 4.0) or 4.0)
+            # The released trials are 4 s.  Keep the full trial, never pad a
+            # shorter one with rest or the next trial.
+            if duration + 1e-6 < 4.0:
+                continue
+            windows.append(Window(
+                onset, onset + 4.0, "imagery", "imagery",
+                {
+                    "object": str(row.get("trial_type", "")),
+                    "imagery_task": task,
+                    "imagery_category": VISUAL_IMAGERY_TASK_CATEGORY.get(task, task),
+                },
+            ))
+        if not windows:
+            continue
+        out.append(Recording(
+            dataset="VisualImagery", subject=subject, session=session, run=task,
+            kind="nemar_zarr",
+            files={"dataset_id": "nm001384", "zarr_rel": zarr_rel, "group": group,
+                   "max_shards": max_shards},
+            windows=windows, license=LICENSES["VisualImagery"],
+            n_channels_source=int(store["groups"][0].get("n_channels", 33)),
+            fs_source=float(store["groups"][0].get("rate", 250.0)),
+            meta={
+                "task": task,
+                "source_path": path,
+                "source_rate_hz": float(store["groups"][0].get("source_rate_hz", 1000.0)),
+                "license_note": "NEMAR nm001384 is CC-BY-4.0; nm000242 mirror is CC-BY-NC-ND-4.0; verify before redistribution.",
+            },
+        ))
+    return out
+
+
 ALL_ADAPTERS = {
     "SAM40": sam40_recordings,
     "PROTEUS": proteus_recordings,
@@ -457,4 +543,5 @@ ALL_ADAPTERS = {
     "ds007262": ds007262_recordings,
     "EEGMAT": eegmat_recordings,
     "ds007955": ds007955_recordings,
+    "VisualImagery": visual_imagery_recordings,
 }

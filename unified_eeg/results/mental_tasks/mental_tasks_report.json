@@ -1,0 +1,159 @@
+{
+  "n_windows": 3228,
+  "n_subjects": 80,
+  "class_subject_counts": {
+    "arithmetic": 58,
+    "imagery": 62
+  },
+  "n_features": 164,
+  "results": [
+    {
+      "setting": "within_sam40_loso",
+      "features": "power",
+      "n_subjects": 40,
+      "n_windows": 1440,
+      "macro_f1": 0.5339772110689094,
+      "balanced_accuracy": 0.5340277777777778,
+      "accuracy": 0.5340277777777778,
+      "auc": 0.5425848765432099
+    },
+    {
+      "setting": "pooled_loso",
+      "features": "power",
+      "n_subjects": 80,
+      "n_windows": 3228,
+      "macro_f1": 0.7329565630318007,
+      "balanced_accuracy": 0.7480566534914361,
+      "accuracy": 0.7329615861214375,
+      "auc": 0.8309010132379697
+    },
+    {
+      "setting": "within_sam40_loso",
+      "features": "connectivity",
+      "n_subjects": 40,
+      "n_windows": 1440,
+      "macro_f1": 0.5520727486326596,
+      "balanced_accuracy": 0.5520833333333334,
+      "accuracy": 0.5520833333333334,
+      "auc": 0.5842361111111112
+    },
+    {
+      "setting": "pooled_loso",
+      "features": "connectivity",
+      "n_subjects": 80,
+      "n_windows": 3228,
+      "macro_f1": 0.7804841860580133,
+      "balanced_accuracy": 0.7867683041596085,
+      "accuracy": 0.781908302354399,
+      "auc": 0.8990816550599158
+    },
+    {
+      "setting": "within_sam40_loso",
+      "features": "power_plus_connectivity",
+      "n_subjects": 40,
+      "n_windows": 1440,
+      "macro_f1": 0.5492096843512726,
+      "balanced_accuracy": 0.5493055555555555,
+      "accuracy": 0.5493055555555556,
+      "auc": 0.5894463734567901
+    },
+    {
+      "setting": "pooled_loso",
+      "features": "power_plus_connectivity",
+      "n_subjects": 80,
+      "n_windows": 3228,
+      "macro_f1": 0.7850625211220007,
+      "balanced_accuracy": 0.7911020139281009,
+      "accuracy": 0.7865551425030979,
+      "auc": 0.8982676140284835
+    },
+    {
+      "setting": "leave_one_dataset_out",
+      "features": "power",
+      "test_dataset": "SAM40",
+      "n_subjects": 40,
+      "n_windows": 1440,
+      "macro_f1": 0.4220264395223192,
+      "balanced_accuracy": 0.4965277777777778,
+      "accuracy": 0.4965277777777778,
+      "auc": 0.49221836419753096
+    },
+    {
+      "setting": "leave_one_dataset_out",
+      "features": "power",
+      "test_dataset": "ds007262",
+      "n_subjects": 18,
+      "n_windows": 1128,
+      "expected_class_recall": 0.25620567375886527,
+      "predicted_arithmetic_rate": 0.25620567375886527
+    },
+    {
+      "setting": "leave_one_dataset_out",
+      "features": "power",
+      "test_dataset": "VisualImagery",
+      "n_subjects": 22,
+      "n_windows": 660,
+      "expected_class_recall": 0.0,
+      "predicted_arithmetic_rate": 0.7075757575757575
+    },
+    {
+      "setting": "leave_one_dataset_out",
+      "features": "connectivity",
+      "test_dataset": "SAM40",
+      "n_subjects": 40,
+      "n_windows": 1440,
+      "macro_f1": 0.5045769421078674,
+      "balanced_accuracy": 0.5055555555555555,
+      "accuracy": 0.5055555555555555,
+      "auc": 0.5091994598765432
+    },
+    {
+      "setting": "leave_one_dataset_out",
+      "features": "connectivity",
+      "test_dataset": "ds007262",
+      "n_subjects": 18,
+      "n_windows": 1128,
+      "expected_class_recall": 0.19237588652482268,
+      "predicted_arithmetic_rate": 0.19237588652482268
+    },
+    {
+      "setting": "leave_one_dataset_out",
+      "features": "connectivity",
+      "test_dataset": "VisualImagery",
+      "n_subjects": 22,
+      "n_windows": 660,
+      "expected_class_recall": 0.0,
+      "predicted_arithmetic_rate": 0.8090909090909091
+    },
+    {
+      "setting": "leave_one_dataset_out",
+      "features": "power_plus_connectivity",
+      "test_dataset": "SAM40",
+      "n_subjects": 40,
+      "n_windows": 1440,
+      "macro_f1": 0.4805474341267421,
+      "balanced_accuracy": 0.49722222222222223,
+      "accuracy": 0.49722222222222223,
+      "auc": 0.5048283179012345
+    },
+    {
+      "setting": "leave_one_dataset_out",
+      "features": "power_plus_connectivity",
+      "test_dataset": "ds007262",
+      "n_subjects": 18,
+      "n_windows": 1128,
+      "expected_class_recall": 0.2801418439716312,
+      "predicted_arithmetic_rate": 0.2801418439716312
+    },
+    {
+      "setting": "leave_one_dataset_out",
+      "features": "power_plus_connectivity",
+      "test_dataset": "VisualImagery",
+      "n_subjects": 22,
+      "n_windows": 660,
+      "expected_class_recall": 0.0,
+      "predicted_arithmetic_rate": 0.8666666666666667
+    }
+  ],
+  "note": "pooled/LODO results are confounded with dataset identity; within-SAM40 is the clean contrast."
+}

@@ -81,12 +81,14 @@ class NEMARZarrStore:
         cfg = self._array["chunk_grid"]["configuration"]
         return int(cfg["chunk_shape"][0]), int(cfg["chunk_shape"][1])
 
-    def shard_jobs(self) -> list[tuple[str, Path, int | None]]:
+    def shard_jobs(self, max_shards: int | None = None) -> list[tuple[str, Path, int | None]]:
         self.prepare()
         shard = self._chunk_shape()
         n_ch = int(self._array["shape"][0])
         n_samp = int(self._array["shape"][1])
         n_chunks_t = math.ceil(n_samp / shard[1])
+        if max_shards is not None:
+            n_chunks_t = min(n_chunks_t, int(max_shards))
         jobs = []
         for j in range(n_chunks_t):
             rel = f"{self.group}/0/c/0/{j}"
@@ -106,7 +108,7 @@ class NEMARZarrStore:
         )
         return codec.decode(blob)
 
-    def read(self) -> tuple[list[str], float, np.ndarray]:
+    def read(self, max_shards: int | None = None) -> tuple[list[str], float, np.ndarray]:
         self.prepare()
         arr = self._array
         shape = (int(arr["shape"][0]), int(arr["shape"][1]))
@@ -119,6 +121,8 @@ class NEMARZarrStore:
         inner_codecs = ocfg["codecs"]
         shard_shape = self._chunk_shape()
         n_t = math.ceil(n_samp / shard_shape[1])
+        if max_shards is not None:
+            n_t = min(n_t, int(max_shards))
         n_c_t = math.ceil(shard_shape[1] / inner_shape[1])
         n_c_c = math.ceil(shard_shape[0] / inner_shape[0])
         entries = n_c_c * n_c_t

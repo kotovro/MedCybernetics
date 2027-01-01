@@ -19,6 +19,24 @@
   `spatial` (только SAM40) из основной задачи убран; `rest` доступен как
   третий класс (`arithmetic / motor / rest`) в обоих наборах.
 
+## Отдельный чистый срез: арифметика против образных
+
+`build_mental_tasks.py` собирает только ментальные задачи, без rest и motor:
+
+- SAM 40: arithmetic + mirror (mirror переименован в `imagery` для этого среза);
+- ds007262 v1.1.0: только arithmetic (rest выброшен);
+- Visual Imagery (NEMAR nm001384): только imagery.
+
+Результат: **80 человек**, арифметика 58, образные 62, 3 228 окон по 4 с,
+128 Гц, 168 признаков. Подробно — `results/mental_tasks/UNIFIED_MENTAL_TASKS_CARD.md`.
+Проверка — `analyze_mental_tasks.py`; внутри SAM 40 контраст слабый, pooled/LODO
+затронуты датасетным конфаундом.
+
+```bash
+python unified_eeg/build_mental_tasks.py --workers 6
+python unified_eeg/analyze_mental_tasks.py
+```
+
 ## Файлы
 
 | Путь | Что |
