@@ -1,0 +1,7 @@
+cache/
+results/parts/
+results_smoke/
+results/build.log
+results/views/
+__pycache__/
+*.pyc

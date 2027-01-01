@@ -1,0 +1,169 @@
+feature,group,description
+rel_delta_frontal,region_relative_bandpower,Mean relative delta power over available channels of the frontal region.
+rel_delta_central,region_relative_bandpower,Mean relative delta power over available channels of the central region.
+rel_delta_temporal,region_relative_bandpower,Mean relative delta power over available channels of the temporal region.
+rel_delta_parietal,region_relative_bandpower,Mean relative delta power over available channels of the parietal region.
+rel_delta_occipital,region_relative_bandpower,Mean relative delta power over available channels of the occipital region.
+rel_theta_frontal,region_relative_bandpower,Mean relative theta power over available channels of the frontal region.
+rel_theta_central,region_relative_bandpower,Mean relative theta power over available channels of the central region.
+rel_theta_temporal,region_relative_bandpower,Mean relative theta power over available channels of the temporal region.
+rel_theta_parietal,region_relative_bandpower,Mean relative theta power over available channels of the parietal region.
+rel_theta_occipital,region_relative_bandpower,Mean relative theta power over available channels of the occipital region.
+rel_alpha_frontal,region_relative_bandpower,Mean relative alpha power over available channels of the frontal region.
+rel_alpha_central,region_relative_bandpower,Mean relative alpha power over available channels of the central region.
+rel_alpha_temporal,region_relative_bandpower,Mean relative alpha power over available channels of the temporal region.
+rel_alpha_parietal,region_relative_bandpower,Mean relative alpha power over available channels of the parietal region.
+rel_alpha_occipital,region_relative_bandpower,Mean relative alpha power over available channels of the occipital region.
+rel_beta_frontal,region_relative_bandpower,Mean relative beta power over available channels of the frontal region.
+rel_beta_central,region_relative_bandpower,Mean relative beta power over available channels of the central region.
+rel_beta_temporal,region_relative_bandpower,Mean relative beta power over available channels of the temporal region.
+rel_beta_parietal,region_relative_bandpower,Mean relative beta power over available channels of the parietal region.
+rel_beta_occipital,region_relative_bandpower,Mean relative beta power over available channels of the occipital region.
+rel_gamma_frontal,region_relative_bandpower,Mean relative gamma power over available channels of the frontal region.
+rel_gamma_central,region_relative_bandpower,Mean relative gamma power over available channels of the central region.
+rel_gamma_temporal,region_relative_bandpower,Mean relative gamma power over available channels of the temporal region.
+rel_gamma_parietal,region_relative_bandpower,Mean relative gamma power over available channels of the parietal region.
+rel_gamma_occipital,region_relative_bandpower,Mean relative gamma power over available channels of the occipital region.
+logabs_delta_frontal,region_log_absolute_power,"Mean log10 absolute delta power (uV^2/Hz) over the frontal region; unit-dependent, prefer rel_* across datasets."
+logabs_delta_central,region_log_absolute_power,"Mean log10 absolute delta power (uV^2/Hz) over the central region; unit-dependent, prefer rel_* across datasets."
+logabs_delta_temporal,region_log_absolute_power,"Mean log10 absolute delta power (uV^2/Hz) over the temporal region; unit-dependent, prefer rel_* across datasets."
+logabs_delta_parietal,region_log_absolute_power,"Mean log10 absolute delta power (uV^2/Hz) over the parietal region; unit-dependent, prefer rel_* across datasets."
+logabs_delta_occipital,region_log_absolute_power,"Mean log10 absolute delta power (uV^2/Hz) over the occipital region; unit-dependent, prefer rel_* across datasets."
+logabs_theta_frontal,region_log_absolute_power,"Mean log10 absolute theta power (uV^2/Hz) over the frontal region; unit-dependent, prefer rel_* across datasets."
+logabs_theta_central,region_log_absolute_power,"Mean log10 absolute theta power (uV^2/Hz) over the central region; unit-dependent, prefer rel_* across datasets."
+logabs_theta_temporal,region_log_absolute_power,"Mean log10 absolute theta power (uV^2/Hz) over the temporal region; unit-dependent, prefer rel_* across datasets."
+logabs_theta_parietal,region_log_absolute_power,"Mean log10 absolute theta power (uV^2/Hz) over the parietal region; unit-dependent, prefer rel_* across datasets."
+logabs_theta_occipital,region_log_absolute_power,"Mean log10 absolute theta power (uV^2/Hz) over the occipital region; unit-dependent, prefer rel_* across datasets."
+logabs_alpha_frontal,region_log_absolute_power,"Mean log10 absolute alpha power (uV^2/Hz) over the frontal region; unit-dependent, prefer rel_* across datasets."
+logabs_alpha_central,region_log_absolute_power,"Mean log10 absolute alpha power (uV^2/Hz) over the central region; unit-dependent, prefer rel_* across datasets."
+logabs_alpha_temporal,region_log_absolute_power,"Mean log10 absolute alpha power (uV^2/Hz) over the temporal region; unit-dependent, prefer rel_* across datasets."
+logabs_alpha_parietal,region_log_absolute_power,"Mean log10 absolute alpha power (uV^2/Hz) over the parietal region; unit-dependent, prefer rel_* across datasets."
+logabs_alpha_occipital,region_log_absolute_power,"Mean log10 absolute alpha power (uV^2/Hz) over the occipital region; unit-dependent, prefer rel_* across datasets."
+logabs_beta_frontal,region_log_absolute_power,"Mean log10 absolute beta power (uV^2/Hz) over the frontal region; unit-dependent, prefer rel_* across datasets."
+logabs_beta_central,region_log_absolute_power,"Mean log10 absolute beta power (uV^2/Hz) over the central region; unit-dependent, prefer rel_* across datasets."
+logabs_beta_temporal,region_log_absolute_power,"Mean log10 absolute beta power (uV^2/Hz) over the temporal region; unit-dependent, prefer rel_* across datasets."
+logabs_beta_parietal,region_log_absolute_power,"Mean log10 absolute beta power (uV^2/Hz) over the parietal region; unit-dependent, prefer rel_* across datasets."
+logabs_beta_occipital,region_log_absolute_power,"Mean log10 absolute beta power (uV^2/Hz) over the occipital region; unit-dependent, prefer rel_* across datasets."
+logabs_gamma_frontal,region_log_absolute_power,"Mean log10 absolute gamma power (uV^2/Hz) over the frontal region; unit-dependent, prefer rel_* across datasets."
+logabs_gamma_central,region_log_absolute_power,"Mean log10 absolute gamma power (uV^2/Hz) over the central region; unit-dependent, prefer rel_* across datasets."
+logabs_gamma_temporal,region_log_absolute_power,"Mean log10 absolute gamma power (uV^2/Hz) over the temporal region; unit-dependent, prefer rel_* across datasets."
+logabs_gamma_parietal,region_log_absolute_power,"Mean log10 absolute gamma power (uV^2/Hz) over the parietal region; unit-dependent, prefer rel_* across datasets."
+logabs_gamma_occipital,region_log_absolute_power,"Mean log10 absolute gamma power (uV^2/Hz) over the occipital region; unit-dependent, prefer rel_* across datasets."
+rel_delta_ch_F3,channel_relative_bandpower,"Relative delta power at core electrode F3 (scale-free, 0-1)."
+rel_theta_ch_F3,channel_relative_bandpower,"Relative theta power at core electrode F3 (scale-free, 0-1)."
+rel_alpha_ch_F3,channel_relative_bandpower,"Relative alpha power at core electrode F3 (scale-free, 0-1)."
+rel_beta_ch_F3,channel_relative_bandpower,"Relative beta power at core electrode F3 (scale-free, 0-1)."
+rel_gamma_ch_F3,channel_relative_bandpower,"Relative gamma power at core electrode F3 (scale-free, 0-1)."
+rel_delta_ch_F4,channel_relative_bandpower,"Relative delta power at core electrode F4 (scale-free, 0-1)."
+rel_theta_ch_F4,channel_relative_bandpower,"Relative theta power at core electrode F4 (scale-free, 0-1)."
+rel_alpha_ch_F4,channel_relative_bandpower,"Relative alpha power at core electrode F4 (scale-free, 0-1)."
+rel_beta_ch_F4,channel_relative_bandpower,"Relative beta power at core electrode F4 (scale-free, 0-1)."
+rel_gamma_ch_F4,channel_relative_bandpower,"Relative gamma power at core electrode F4 (scale-free, 0-1)."
+rel_delta_ch_CZ,channel_relative_bandpower,"Relative delta power at core electrode CZ (scale-free, 0-1)."
+rel_theta_ch_CZ,channel_relative_bandpower,"Relative theta power at core electrode CZ (scale-free, 0-1)."
+rel_alpha_ch_CZ,channel_relative_bandpower,"Relative alpha power at core electrode CZ (scale-free, 0-1)."
+rel_beta_ch_CZ,channel_relative_bandpower,"Relative beta power at core electrode CZ (scale-free, 0-1)."
+rel_gamma_ch_CZ,channel_relative_bandpower,"Relative gamma power at core electrode CZ (scale-free, 0-1)."
+rel_delta_ch_P3,channel_relative_bandpower,"Relative delta power at core electrode P3 (scale-free, 0-1)."
+rel_theta_ch_P3,channel_relative_bandpower,"Relative theta power at core electrode P3 (scale-free, 0-1)."
+rel_alpha_ch_P3,channel_relative_bandpower,"Relative alpha power at core electrode P3 (scale-free, 0-1)."
+rel_beta_ch_P3,channel_relative_bandpower,"Relative beta power at core electrode P3 (scale-free, 0-1)."
+rel_gamma_ch_P3,channel_relative_bandpower,"Relative gamma power at core electrode P3 (scale-free, 0-1)."
+rel_delta_ch_PZ,channel_relative_bandpower,"Relative delta power at core electrode PZ (scale-free, 0-1)."
+rel_theta_ch_PZ,channel_relative_bandpower,"Relative theta power at core electrode PZ (scale-free, 0-1)."
+rel_alpha_ch_PZ,channel_relative_bandpower,"Relative alpha power at core electrode PZ (scale-free, 0-1)."
+rel_beta_ch_PZ,channel_relative_bandpower,"Relative beta power at core electrode PZ (scale-free, 0-1)."
+rel_gamma_ch_PZ,channel_relative_bandpower,"Relative gamma power at core electrode PZ (scale-free, 0-1)."
+rel_delta_ch_P4,channel_relative_bandpower,"Relative delta power at core electrode P4 (scale-free, 0-1)."
+rel_theta_ch_P4,channel_relative_bandpower,"Relative theta power at core electrode P4 (scale-free, 0-1)."
+rel_alpha_ch_P4,channel_relative_bandpower,"Relative alpha power at core electrode P4 (scale-free, 0-1)."
+rel_beta_ch_P4,channel_relative_bandpower,"Relative beta power at core electrode P4 (scale-free, 0-1)."
+rel_gamma_ch_P4,channel_relative_bandpower,"Relative gamma power at core electrode P4 (scale-free, 0-1)."
+asym_alpha_frontal,asymmetry,Log-power asymmetry (right minus left) for alpha at frontal/parietal electrodes.
+asym_alpha_parietal,asymmetry,Log-power asymmetry (right minus left) for alpha at frontal/parietal electrodes.
+asym_beta_frontal,asymmetry,Log-power asymmetry (right minus left) for beta at frontal/parietal electrodes.
+asym_beta_parietal,asymmetry,Log-power asymmetry (right minus left) for beta at frontal/parietal electrodes.
+global_rel_delta,global_relative_bandpower,Mean relative delta power over all available channels.
+global_rel_theta,global_relative_bandpower,Mean relative theta power over all available channels.
+global_rel_alpha,global_relative_bandpower,Mean relative alpha power over all available channels.
+global_rel_beta,global_relative_bandpower,Mean relative beta power over all available channels.
+global_rel_gamma,global_relative_bandpower,Mean relative gamma power over all available channels.
+theta_beta_ratio,global_ratio,Global theta / beta relative-power ratio.
+alpha_theta_ratio,global_ratio,Global alpha / theta relative-power ratio.
+spectral_entropy,global,Normalized Shannon entropy of the mean 1-45 Hz PSD.
+total_log_power,global,"log10 total 1-45 Hz power; unit-dependent, prefer rel_* across datasets."
+coh_delta_within_frontal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_frontal in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_within_central,region_coherence,Mean magnitude-squared coherence between channels of region pair within_central in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_within_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_temporal in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_within_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_parietal in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_within_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair within_occipital in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_frontal_central,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_central in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_frontal_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_temporal in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_frontal_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_parietal in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_frontal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_occipital in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_central_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair central_temporal in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_central_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair central_parietal in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_central_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair central_occipital in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_temporal_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair temporal_parietal in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_temporal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair temporal_occipital in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_delta_parietal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair parietal_occipital in delta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_within_frontal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_frontal in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_within_central,region_coherence,Mean magnitude-squared coherence between channels of region pair within_central in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_within_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_temporal in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_within_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_parietal in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_within_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair within_occipital in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_frontal_central,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_central in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_frontal_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_temporal in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_frontal_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_parietal in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_frontal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_occipital in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_central_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair central_temporal in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_central_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair central_parietal in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_central_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair central_occipital in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_temporal_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair temporal_parietal in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_temporal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair temporal_occipital in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_theta_parietal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair parietal_occipital in theta band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_within_frontal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_frontal in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_within_central,region_coherence,Mean magnitude-squared coherence between channels of region pair within_central in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_within_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_temporal in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_within_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_parietal in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_within_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair within_occipital in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_frontal_central,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_central in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_frontal_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_temporal in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_frontal_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_parietal in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_frontal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_occipital in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_central_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair central_temporal in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_central_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair central_parietal in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_central_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair central_occipital in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_temporal_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair temporal_parietal in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_temporal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair temporal_occipital in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_alpha_parietal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair parietal_occipital in alpha band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_within_frontal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_frontal in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_within_central,region_coherence,Mean magnitude-squared coherence between channels of region pair within_central in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_within_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_temporal in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_within_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_parietal in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_within_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair within_occipital in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_frontal_central,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_central in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_frontal_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_temporal in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_frontal_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_parietal in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_frontal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_occipital in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_central_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair central_temporal in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_central_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair central_parietal in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_central_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair central_occipital in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_temporal_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair temporal_parietal in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_temporal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair temporal_occipital in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_beta_parietal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair parietal_occipital in beta band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_within_frontal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_frontal in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_within_central,region_coherence,Mean magnitude-squared coherence between channels of region pair within_central in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_within_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_temporal in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_within_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair within_parietal in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_within_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair within_occipital in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_frontal_central,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_central in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_frontal_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_temporal in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_frontal_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_parietal in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_frontal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair frontal_occipital in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_central_temporal,region_coherence,Mean magnitude-squared coherence between channels of region pair central_temporal in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_central_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair central_parietal in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_central_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair central_occipital in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_temporal_parietal,region_coherence,Mean magnitude-squared coherence between channels of region pair temporal_parietal in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_temporal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair temporal_occipital in gamma band (synchronisation proxy; sensitive to volume conduction).
+coh_gamma_parietal_occipital,region_coherence,Mean magnitude-squared coherence between channels of region pair parietal_occipital in gamma band (synchronisation proxy; sensitive to volume conduction).

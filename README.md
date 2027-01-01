@@ -10,6 +10,7 @@
 | [LIT_MAP_NEURO.md](LIT_MAP_NEURO.md) | тема 3 (резерв): предиктор намерения — карта литературы и парадигма |
 | [CONTEXT_NEURO.md](CONTEXT_NEURO.md) | бриф темы 3 |
 | [GRANTS.md](GRANTS.md) | гранты, регуляторика, бизнес-модели |
+| [unified_eeg/README.md](unified_eeg/README.md) | объединённый EEG-датасет из перспективных наборов: анализ и сборка |
 
 Читать в порядке: `PORTFOLIO.md` → нужная тема → `GRANTS.md`.
 
