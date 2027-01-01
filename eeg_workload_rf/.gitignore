@@ -1,0 +1,11 @@
+# Local data and generated artifacts (not part of the source branch)
+data/
+artifacts/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large model binaries
+*.joblib
+*.pkl

@@ -1,0 +1,80 @@
+{
+  "n_all": 18,
+  "soft_pass": 15,
+  "strict_pass": 13,
+  "soft_ids": [
+    "sub-001",
+    "sub-003",
+    "sub-004",
+    "sub-005",
+    "sub-007",
+    "sub-009",
+    "sub-010",
+    "sub-011",
+    "sub-012",
+    "sub-014",
+    "sub-015",
+    "sub-016",
+    "sub-018",
+    "sub-019",
+    "sub-020"
+  ],
+  "strict_ids": [
+    "sub-001",
+    "sub-003",
+    "sub-004",
+    "sub-005",
+    "sub-007",
+    "sub-009",
+    "sub-010",
+    "sub-012",
+    "sub-014",
+    "sub-015",
+    "sub-016",
+    "sub-018",
+    "sub-019"
+  ],
+  "excluded_soft": [
+    "sub-006",
+    "sub-008",
+    "sub-013"
+  ],
+  "excluded_strict": [
+    "sub-006",
+    "sub-008",
+    "sub-011",
+    "sub-013",
+    "sub-020"
+  ],
+  "gross_artifact_threshold_uv": 1000.0,
+  "gross_artifacts_all_trials": 33,
+  "gross_artifacts_main": 27,
+  "qc_report": "D:\\Repositories\\MedCybernetics\\eeg_workload_rf\\artifacts\\preprocessed\\qc_subject_report.csv",
+  "epoch_metrics": "D:\\Repositories\\MedCybernetics\\eeg_workload_rf\\artifacts\\preprocessed\\qc_epoch_metrics.csv",
+  "filtered": {
+    "qc13": {
+      "segments": "D:\\Repositories\\MedCybernetics\\eeg_workload_rf\\artifacts\\preprocessed\\features_segments_qc13.csv",
+      "condition_blocks": "D:\\Repositories\\MedCybernetics\\eeg_workload_rf\\artifacts\\preprocessed\\features_condition_blocks_qc13.csv",
+      "n_segments": 909,
+      "n_main_segments": 819,
+      "n_condition_blocks": 91,
+      "drop_gross": false
+    },
+    "qc13_amp": {
+      "segments": "D:\\Repositories\\MedCybernetics\\eeg_workload_rf\\artifacts\\preprocessed\\features_segments_qc13_amp.csv",
+      "condition_blocks": "D:\\Repositories\\MedCybernetics\\eeg_workload_rf\\artifacts\\preprocessed\\features_condition_blocks_qc13_amp.csv",
+      "n_segments": 879,
+      "n_main_segments": 795,
+      "n_condition_blocks": 91,
+      "drop_gross": true
+    },
+    "qc15": {
+      "segments": "D:\\Repositories\\MedCybernetics\\eeg_workload_rf\\artifacts\\preprocessed\\features_segments_qc15.csv",
+      "condition_blocks": "D:\\Repositories\\MedCybernetics\\eeg_workload_rf\\artifacts\\preprocessed\\features_condition_blocks_qc15.csv",
+      "n_segments": 1045,
+      "n_main_segments": 941,
+      "n_condition_blocks": 105,
+      "drop_gross": false
+    }
+  }
+}

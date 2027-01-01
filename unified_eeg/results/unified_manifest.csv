@@ -1,0 +1,574 @@
+dataset,subject,session,run,kind,source_path,fs_source,n_channels_source,n_windows,license
+ds007262,sub-001,task-arithmetic,,brainvision,ds007262/sub-001/eeg/sub-001_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-003,task-arithmetic,,brainvision,ds007262/sub-003/eeg/sub-003_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-004,task-arithmetic,,brainvision,ds007262/sub-004/eeg/sub-004_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-005,task-arithmetic,,brainvision,ds007262/sub-005/eeg/sub-005_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-006,task-arithmetic,,brainvision,ds007262/sub-006/eeg/sub-006_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-007,task-arithmetic,,brainvision,ds007262/sub-007/eeg/sub-007_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-008,task-arithmetic,,brainvision,ds007262/sub-008/eeg/sub-008_task-arithmetic_eeg.vhdr,250.0,19,77,CC0-1.0
+ds007262,sub-009,task-arithmetic,,brainvision,ds007262/sub-009/eeg/sub-009_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-010,task-arithmetic,,brainvision,ds007262/sub-010/eeg/sub-010_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-011,task-arithmetic,,brainvision,ds007262/sub-011/eeg/sub-011_task-arithmetic_eeg.vhdr,250.0,19,77,CC0-1.0
+ds007262,sub-012,task-arithmetic,,brainvision,ds007262/sub-012/eeg/sub-012_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-013,task-arithmetic,,brainvision,ds007262/sub-013/eeg/sub-013_task-arithmetic_eeg.vhdr,250.0,19,76,CC0-1.0
+ds007262,sub-014,task-arithmetic,,brainvision,ds007262/sub-014/eeg/sub-014_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-015,task-arithmetic,,brainvision,ds007262/sub-015/eeg/sub-015_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-016,task-arithmetic,,brainvision,ds007262/sub-016/eeg/sub-016_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-018,task-arithmetic,,brainvision,ds007262/sub-018/eeg/sub-018_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-019,task-arithmetic,,brainvision,ds007262/sub-019/eeg/sub-019_task-arithmetic_eeg.vhdr,250.0,19,78,CC0-1.0
+ds007262,sub-020,task-arithmetic,,brainvision,ds007262/sub-020/eeg/sub-020_task-arithmetic_eeg.vhdr,250.0,19,76,CC0-1.0
+ds007955,sub-01,task-wordassociation,,eeglab,ds007955/sub-01/eeg/sub-01_task-wordassociation_eeg.set,250.0,8,16,CC0-1.0
+ds007955,sub-02,task-wordassociation,,eeglab,ds007955/sub-02/eeg/sub-02_task-wordassociation_eeg.set,250.0,8,10,CC0-1.0
+ds007955,sub-03,task-wordassociation,,eeglab,ds007955/sub-03/eeg/sub-03_task-wordassociation_eeg.set,250.0,8,13,CC0-1.0
+ds007955,sub-04,task-wordassociation,,eeglab,ds007955/sub-04/eeg/sub-04_task-wordassociation_eeg.set,250.0,8,9,CC0-1.0
+ds007955,sub-05,task-wordassociation,,eeglab,ds007955/sub-05/eeg/sub-05_task-wordassociation_eeg.set,250.0,8,16,CC0-1.0
+ds007955,sub-06,task-wordassociation,,eeglab,ds007955/sub-06/eeg/sub-06_task-wordassociation_eeg.set,250.0,8,19,CC0-1.0
+ds007955,sub-07,task-wordassociation,,eeglab,ds007955/sub-07/eeg/sub-07_task-wordassociation_eeg.set,250.0,8,18,CC0-1.0
+ds007955,sub-08,task-wordassociation,,eeglab,ds007955/sub-08/eeg/sub-08_task-wordassociation_eeg.set,250.0,8,16,CC0-1.0
+ds007955,sub-09,task-wordassociation,,eeglab,ds007955/sub-09/eeg/sub-09_task-wordassociation_eeg.set,250.0,8,34,CC0-1.0
+EEGMAT,Subject00,rec-1,,edf,Subject00_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject00,rec-2,,edf,Subject00_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject01,rec-1,,edf,Subject01_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject01,rec-2,,edf,Subject01_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject02,rec-1,,edf,Subject02_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject02,rec-2,,edf,Subject02_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject03,rec-1,,edf,Subject03_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject03,rec-2,,edf,Subject03_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject04,rec-1,,edf,Subject04_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject04,rec-2,,edf,Subject04_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject05,rec-1,,edf,Subject05_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject05,rec-2,,edf,Subject05_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject06,rec-1,,edf,Subject06_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject06,rec-2,,edf,Subject06_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject07,rec-1,,edf,Subject07_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject07,rec-2,,edf,Subject07_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject08,rec-1,,edf,Subject08_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject08,rec-2,,edf,Subject08_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject09,rec-1,,edf,Subject09_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject09,rec-2,,edf,Subject09_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject10,rec-1,,edf,Subject10_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject10,rec-2,,edf,Subject10_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject11,rec-1,,edf,Subject11_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject11,rec-2,,edf,Subject11_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject12,rec-1,,edf,Subject12_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject12,rec-2,,edf,Subject12_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject13,rec-1,,edf,Subject13_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject13,rec-2,,edf,Subject13_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject14,rec-1,,edf,Subject14_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject14,rec-2,,edf,Subject14_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject15,rec-1,,edf,Subject15_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject15,rec-2,,edf,Subject15_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject16,rec-1,,edf,Subject16_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject16,rec-2,,edf,Subject16_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject17,rec-1,,edf,Subject17_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject17,rec-2,,edf,Subject17_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject18,rec-1,,edf,Subject18_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject18,rec-2,,edf,Subject18_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject19,rec-1,,edf,Subject19_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject19,rec-2,,edf,Subject19_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject20,rec-1,,edf,Subject20_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject20,rec-2,,edf,Subject20_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject21,rec-1,,edf,Subject21_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject21,rec-2,,edf,Subject21_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject22,rec-1,,edf,Subject22_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject22,rec-2,,edf,Subject22_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject23,rec-1,,edf,Subject23_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject23,rec-2,,edf,Subject23_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject24,rec-1,,edf,Subject24_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject24,rec-2,,edf,Subject24_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject25,rec-1,,edf,Subject25_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject25,rec-2,,edf,Subject25_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject26,rec-1,,edf,Subject26_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject26,rec-2,,edf,Subject26_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject27,rec-1,,edf,Subject27_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject27,rec-2,,edf,Subject27_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject28,rec-1,,edf,Subject28_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject28,rec-2,,edf,Subject28_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject29,rec-1,,edf,Subject29_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject29,rec-2,,edf,Subject29_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject30,rec-1,,edf,Subject30_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject30,rec-2,,edf,Subject30_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject31,rec-1,,edf,Subject31_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject31,rec-2,,edf,Subject31_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject32,rec-1,,edf,Subject32_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject32,rec-2,,edf,Subject32_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject33,rec-1,,edf,Subject33_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject33,rec-2,,edf,Subject33_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject34,rec-1,,edf,Subject34_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject34,rec-2,,edf,Subject34_2.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject35,rec-1,,edf,Subject35_1.edf,500.0,19,15,ODC-BY-1.0
+EEGMAT,Subject35,rec-2,,edf,Subject35_2.edf,500.0,19,15,ODC-BY-1.0
+PROTEUS,sub-P01,ses-1,2.0,nemar_zarr,sub-P01/ses-1/eeg/sub-P01_ses-1_task-AcquisitionBH_run-2_eeg.edf,250.0,41,68,CC-BY-4.0
+PROTEUS,sub-P01,ses-1,1.0,nemar_zarr,sub-P01/ses-1/eeg/sub-P01_ses-1_task-AcquisitionGraz_run-1_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P01,ses-1,0.0,nemar_zarr,sub-P01/ses-1/eeg/sub-P01_ses-1_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P01,ses-1,0.0,nemar_zarr,sub-P01/ses-1/eeg/sub-P01_ses-1_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P02,ses-1,1.0,nemar_zarr,sub-P02/ses-1/eeg/sub-P02_ses-1_task-AcquisitionBH_run-1_eeg.edf,250.0,41,66,CC-BY-4.0
+PROTEUS,sub-P02,ses-1,2.0,nemar_zarr,sub-P02/ses-1/eeg/sub-P02_ses-1_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P02,ses-1,0.0,nemar_zarr,sub-P02/ses-1/eeg/sub-P02_ses-1_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P02,ses-1,0.0,nemar_zarr,sub-P02/ses-1/eeg/sub-P02_ses-1_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P03,ses-1,1.0,nemar_zarr,sub-P03/ses-1/eeg/sub-P03_ses-1_task-AcquisitionBH_run-1_eeg.edf,250.0,41,66,CC-BY-4.0
+PROTEUS,sub-P03,ses-1,2.0,nemar_zarr,sub-P03/ses-1/eeg/sub-P03_ses-1_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P03,ses-1,0.0,nemar_zarr,sub-P03/ses-1/eeg/sub-P03_ses-1_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P03,ses-1,0.0,nemar_zarr,sub-P03/ses-1/eeg/sub-P03_ses-1_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P04,ses-1,1.0,nemar_zarr,sub-P04/ses-1/eeg/sub-P04_ses-1_task-AcquisitionBH_run-1_eeg.edf,250.0,41,66,CC-BY-4.0
+PROTEUS,sub-P04,ses-1,2.0,nemar_zarr,sub-P04/ses-1/eeg/sub-P04_ses-1_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P04,ses-1,0.0,nemar_zarr,sub-P04/ses-1/eeg/sub-P04_ses-1_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P04,ses-1,0.0,nemar_zarr,sub-P04/ses-1/eeg/sub-P04_ses-1_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P04,ses-2,1.0,nemar_zarr,sub-P04/ses-2/eeg/sub-P04_ses-2_task-AcquisitionBH_run-1_eeg.edf,250.0,41,66,CC-BY-4.0
+PROTEUS,sub-P04,ses-2,2.0,nemar_zarr,sub-P04/ses-2/eeg/sub-P04_ses-2_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P04,ses-2,0.0,nemar_zarr,sub-P04/ses-2/eeg/sub-P04_ses-2_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P04,ses-2,0.0,nemar_zarr,sub-P04/ses-2/eeg/sub-P04_ses-2_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P04,ses-3,1.0,nemar_zarr,sub-P04/ses-3/eeg/sub-P04_ses-3_task-AcquisitionBH_run-1_eeg.edf,250.0,41,64,CC-BY-4.0
+PROTEUS,sub-P04,ses-3,2.0,nemar_zarr,sub-P04/ses-3/eeg/sub-P04_ses-3_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P04,ses-3,0.0,nemar_zarr,sub-P04/ses-3/eeg/sub-P04_ses-3_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P04,ses-3,0.0,nemar_zarr,sub-P04/ses-3/eeg/sub-P04_ses-3_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P05,ses-1,2.0,nemar_zarr,sub-P05/ses-1/eeg/sub-P05_ses-1_task-AcquisitionBH_run-2_eeg.edf,250.0,41,68,CC-BY-4.0
+PROTEUS,sub-P05,ses-1,1.0,nemar_zarr,sub-P05/ses-1/eeg/sub-P05_ses-1_task-AcquisitionGraz_run-1_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P05,ses-1,0.0,nemar_zarr,sub-P05/ses-1/eeg/sub-P05_ses-1_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P05,ses-1,0.0,nemar_zarr,sub-P05/ses-1/eeg/sub-P05_ses-1_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P06,ses-1,1.0,nemar_zarr,sub-P06/ses-1/eeg/sub-P06_ses-1_task-AcquisitionBH_run-1_eeg.edf,250.0,41,62,CC-BY-4.0
+PROTEUS,sub-P06,ses-1,2.0,nemar_zarr,sub-P06/ses-1/eeg/sub-P06_ses-1_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P06,ses-1,0.0,nemar_zarr,sub-P06/ses-1/eeg/sub-P06_ses-1_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P06,ses-1,0.0,nemar_zarr,sub-P06/ses-1/eeg/sub-P06_ses-1_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P07,ses-1,1.0,nemar_zarr,sub-P07/ses-1/eeg/sub-P07_ses-1_task-AcquisitionBH_run-1_eeg.edf,250.0,41,66,CC-BY-4.0
+PROTEUS,sub-P07,ses-1,2.0,nemar_zarr,sub-P07/ses-1/eeg/sub-P07_ses-1_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P07,ses-1,0.0,nemar_zarr,sub-P07/ses-1/eeg/sub-P07_ses-1_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P07,ses-1,0.0,nemar_zarr,sub-P07/ses-1/eeg/sub-P07_ses-1_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P08,ses-1,1.0,nemar_zarr,sub-P08/ses-1/eeg/sub-P08_ses-1_task-AcquisitionBH_run-1_eeg.edf,250.0,41,66,CC-BY-4.0
+PROTEUS,sub-P08,ses-1,2.0,nemar_zarr,sub-P08/ses-1/eeg/sub-P08_ses-1_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P08,ses-1,0.0,nemar_zarr,sub-P08/ses-1/eeg/sub-P08_ses-1_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P08,ses-1,0.0,nemar_zarr,sub-P08/ses-1/eeg/sub-P08_ses-1_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P09,ses-1,1.0,nemar_zarr,sub-P09/ses-1/eeg/sub-P09_ses-1_task-AcquisitionBH_run-1_eeg.edf,250.0,41,66,CC-BY-4.0
+PROTEUS,sub-P09,ses-1,2.0,nemar_zarr,sub-P09/ses-1/eeg/sub-P09_ses-1_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P09,ses-1,0.0,nemar_zarr,sub-P09/ses-1/eeg/sub-P09_ses-1_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P09,ses-1,0.0,nemar_zarr,sub-P09/ses-1/eeg/sub-P09_ses-1_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P10,ses-1,1.0,nemar_zarr,sub-P10/ses-1/eeg/sub-P10_ses-1_task-AcquisitionBH_run-1_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P10,ses-1,2.0,nemar_zarr,sub-P10/ses-1/eeg/sub-P10_ses-1_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P10,ses-1,0.0,nemar_zarr,sub-P10/ses-1/eeg/sub-P10_ses-1_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P10,ses-1,0.0,nemar_zarr,sub-P10/ses-1/eeg/sub-P10_ses-1_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P10,ses-2,1.0,nemar_zarr,sub-P10/ses-2/eeg/sub-P10_ses-2_task-AcquisitionBH_run-1_eeg.edf,250.0,41,60,CC-BY-4.0
+PROTEUS,sub-P10,ses-2,2.0,nemar_zarr,sub-P10/ses-2/eeg/sub-P10_ses-2_task-AcquisitionGraz_run-2_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P10,ses-2,0.0,nemar_zarr,sub-P10/ses-2/eeg/sub-P10_ses-2_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P10,ses-2,0.0,nemar_zarr,sub-P10/ses-2/eeg/sub-P10_ses-2_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P10,ses-3,2.0,nemar_zarr,sub-P10/ses-3/eeg/sub-P10_ses-3_task-AcquisitionBH_run-2_eeg.edf,250.0,41,62,CC-BY-4.0
+PROTEUS,sub-P10,ses-3,1.0,nemar_zarr,sub-P10/ses-3/eeg/sub-P10_ses-3_task-AcquisitionGraz_run-1_eeg.edf,250.0,41,72,CC-BY-4.0
+PROTEUS,sub-P10,ses-3,0.0,nemar_zarr,sub-P10/ses-3/eeg/sub-P10_ses-3_task-BaselineCE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+PROTEUS,sub-P10,ses-3,0.0,nemar_zarr,sub-P10/ses-3/eeg/sub-P10_ses-3_task-BaselineOE_run-0_eeg.edf,250.0,41,30,CC-BY-4.0
+SAM40,sub-01,arithmetic,1.0,nemar_zarr,sub-01/eeg/sub-01_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-01,arithmetic,2.0,nemar_zarr,sub-01/eeg/sub-01_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-01,arithmetic,3.0,nemar_zarr,sub-01/eeg/sub-01_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-01,mirror,1.0,nemar_zarr,sub-01/eeg/sub-01_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-01,mirror,2.0,nemar_zarr,sub-01/eeg/sub-01_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-01,mirror,3.0,nemar_zarr,sub-01/eeg/sub-01_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-01,relax,1.0,nemar_zarr,sub-01/eeg/sub-01_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-01,relax,2.0,nemar_zarr,sub-01/eeg/sub-01_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-01,relax,3.0,nemar_zarr,sub-01/eeg/sub-01_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-02,arithmetic,1.0,nemar_zarr,sub-02/eeg/sub-02_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-02,arithmetic,2.0,nemar_zarr,sub-02/eeg/sub-02_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-02,arithmetic,3.0,nemar_zarr,sub-02/eeg/sub-02_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-02,mirror,1.0,nemar_zarr,sub-02/eeg/sub-02_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-02,mirror,2.0,nemar_zarr,sub-02/eeg/sub-02_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-02,mirror,3.0,nemar_zarr,sub-02/eeg/sub-02_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-02,relax,1.0,nemar_zarr,sub-02/eeg/sub-02_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-02,relax,2.0,nemar_zarr,sub-02/eeg/sub-02_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-02,relax,3.0,nemar_zarr,sub-02/eeg/sub-02_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-03,arithmetic,1.0,nemar_zarr,sub-03/eeg/sub-03_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-03,arithmetic,2.0,nemar_zarr,sub-03/eeg/sub-03_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-03,arithmetic,3.0,nemar_zarr,sub-03/eeg/sub-03_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-03,mirror,1.0,nemar_zarr,sub-03/eeg/sub-03_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-03,mirror,2.0,nemar_zarr,sub-03/eeg/sub-03_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-03,mirror,3.0,nemar_zarr,sub-03/eeg/sub-03_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-03,relax,1.0,nemar_zarr,sub-03/eeg/sub-03_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-03,relax,2.0,nemar_zarr,sub-03/eeg/sub-03_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-03,relax,3.0,nemar_zarr,sub-03/eeg/sub-03_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-04,arithmetic,1.0,nemar_zarr,sub-04/eeg/sub-04_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-04,arithmetic,2.0,nemar_zarr,sub-04/eeg/sub-04_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-04,arithmetic,3.0,nemar_zarr,sub-04/eeg/sub-04_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-04,mirror,1.0,nemar_zarr,sub-04/eeg/sub-04_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-04,mirror,2.0,nemar_zarr,sub-04/eeg/sub-04_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-04,mirror,3.0,nemar_zarr,sub-04/eeg/sub-04_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-04,relax,1.0,nemar_zarr,sub-04/eeg/sub-04_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-04,relax,2.0,nemar_zarr,sub-04/eeg/sub-04_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-04,relax,3.0,nemar_zarr,sub-04/eeg/sub-04_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-05,arithmetic,1.0,nemar_zarr,sub-05/eeg/sub-05_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-05,arithmetic,2.0,nemar_zarr,sub-05/eeg/sub-05_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-05,arithmetic,3.0,nemar_zarr,sub-05/eeg/sub-05_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-05,mirror,1.0,nemar_zarr,sub-05/eeg/sub-05_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-05,mirror,2.0,nemar_zarr,sub-05/eeg/sub-05_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-05,mirror,3.0,nemar_zarr,sub-05/eeg/sub-05_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-05,relax,1.0,nemar_zarr,sub-05/eeg/sub-05_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-05,relax,2.0,nemar_zarr,sub-05/eeg/sub-05_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-05,relax,3.0,nemar_zarr,sub-05/eeg/sub-05_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-06,arithmetic,1.0,nemar_zarr,sub-06/eeg/sub-06_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-06,arithmetic,2.0,nemar_zarr,sub-06/eeg/sub-06_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-06,arithmetic,3.0,nemar_zarr,sub-06/eeg/sub-06_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-06,mirror,1.0,nemar_zarr,sub-06/eeg/sub-06_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-06,mirror,2.0,nemar_zarr,sub-06/eeg/sub-06_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-06,mirror,3.0,nemar_zarr,sub-06/eeg/sub-06_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-06,relax,1.0,nemar_zarr,sub-06/eeg/sub-06_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-06,relax,2.0,nemar_zarr,sub-06/eeg/sub-06_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-06,relax,3.0,nemar_zarr,sub-06/eeg/sub-06_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-07,arithmetic,1.0,nemar_zarr,sub-07/eeg/sub-07_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-07,arithmetic,2.0,nemar_zarr,sub-07/eeg/sub-07_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-07,arithmetic,3.0,nemar_zarr,sub-07/eeg/sub-07_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-07,mirror,1.0,nemar_zarr,sub-07/eeg/sub-07_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-07,mirror,2.0,nemar_zarr,sub-07/eeg/sub-07_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-07,mirror,3.0,nemar_zarr,sub-07/eeg/sub-07_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-07,relax,1.0,nemar_zarr,sub-07/eeg/sub-07_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-07,relax,2.0,nemar_zarr,sub-07/eeg/sub-07_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-07,relax,3.0,nemar_zarr,sub-07/eeg/sub-07_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-08,arithmetic,1.0,nemar_zarr,sub-08/eeg/sub-08_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-08,arithmetic,2.0,nemar_zarr,sub-08/eeg/sub-08_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-08,arithmetic,3.0,nemar_zarr,sub-08/eeg/sub-08_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-08,mirror,1.0,nemar_zarr,sub-08/eeg/sub-08_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-08,mirror,2.0,nemar_zarr,sub-08/eeg/sub-08_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-08,mirror,3.0,nemar_zarr,sub-08/eeg/sub-08_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-08,relax,1.0,nemar_zarr,sub-08/eeg/sub-08_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-08,relax,2.0,nemar_zarr,sub-08/eeg/sub-08_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-08,relax,3.0,nemar_zarr,sub-08/eeg/sub-08_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-09,arithmetic,1.0,nemar_zarr,sub-09/eeg/sub-09_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-09,arithmetic,2.0,nemar_zarr,sub-09/eeg/sub-09_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-09,arithmetic,3.0,nemar_zarr,sub-09/eeg/sub-09_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-09,mirror,1.0,nemar_zarr,sub-09/eeg/sub-09_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-09,mirror,2.0,nemar_zarr,sub-09/eeg/sub-09_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-09,mirror,3.0,nemar_zarr,sub-09/eeg/sub-09_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-09,relax,1.0,nemar_zarr,sub-09/eeg/sub-09_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-09,relax,2.0,nemar_zarr,sub-09/eeg/sub-09_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-09,relax,3.0,nemar_zarr,sub-09/eeg/sub-09_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-10,arithmetic,1.0,nemar_zarr,sub-10/eeg/sub-10_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-10,arithmetic,2.0,nemar_zarr,sub-10/eeg/sub-10_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-10,arithmetic,3.0,nemar_zarr,sub-10/eeg/sub-10_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-10,mirror,1.0,nemar_zarr,sub-10/eeg/sub-10_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-10,mirror,2.0,nemar_zarr,sub-10/eeg/sub-10_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-10,mirror,3.0,nemar_zarr,sub-10/eeg/sub-10_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-10,relax,1.0,nemar_zarr,sub-10/eeg/sub-10_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-10,relax,2.0,nemar_zarr,sub-10/eeg/sub-10_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-10,relax,3.0,nemar_zarr,sub-10/eeg/sub-10_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-11,arithmetic,1.0,nemar_zarr,sub-11/eeg/sub-11_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-11,arithmetic,2.0,nemar_zarr,sub-11/eeg/sub-11_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-11,arithmetic,3.0,nemar_zarr,sub-11/eeg/sub-11_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-11,mirror,1.0,nemar_zarr,sub-11/eeg/sub-11_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-11,mirror,2.0,nemar_zarr,sub-11/eeg/sub-11_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-11,mirror,3.0,nemar_zarr,sub-11/eeg/sub-11_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-11,relax,1.0,nemar_zarr,sub-11/eeg/sub-11_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-11,relax,2.0,nemar_zarr,sub-11/eeg/sub-11_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-11,relax,3.0,nemar_zarr,sub-11/eeg/sub-11_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-12,arithmetic,1.0,nemar_zarr,sub-12/eeg/sub-12_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-12,arithmetic,2.0,nemar_zarr,sub-12/eeg/sub-12_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-12,arithmetic,3.0,nemar_zarr,sub-12/eeg/sub-12_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-12,mirror,1.0,nemar_zarr,sub-12/eeg/sub-12_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-12,mirror,2.0,nemar_zarr,sub-12/eeg/sub-12_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-12,mirror,3.0,nemar_zarr,sub-12/eeg/sub-12_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-12,relax,1.0,nemar_zarr,sub-12/eeg/sub-12_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-12,relax,2.0,nemar_zarr,sub-12/eeg/sub-12_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-12,relax,3.0,nemar_zarr,sub-12/eeg/sub-12_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-13,arithmetic,1.0,nemar_zarr,sub-13/eeg/sub-13_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-13,arithmetic,2.0,nemar_zarr,sub-13/eeg/sub-13_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-13,arithmetic,3.0,nemar_zarr,sub-13/eeg/sub-13_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-13,mirror,1.0,nemar_zarr,sub-13/eeg/sub-13_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-13,mirror,2.0,nemar_zarr,sub-13/eeg/sub-13_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-13,mirror,3.0,nemar_zarr,sub-13/eeg/sub-13_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-13,relax,1.0,nemar_zarr,sub-13/eeg/sub-13_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-13,relax,2.0,nemar_zarr,sub-13/eeg/sub-13_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-13,relax,3.0,nemar_zarr,sub-13/eeg/sub-13_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-14,arithmetic,1.0,nemar_zarr,sub-14/eeg/sub-14_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-14,arithmetic,2.0,nemar_zarr,sub-14/eeg/sub-14_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-14,arithmetic,3.0,nemar_zarr,sub-14/eeg/sub-14_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-14,mirror,1.0,nemar_zarr,sub-14/eeg/sub-14_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-14,mirror,2.0,nemar_zarr,sub-14/eeg/sub-14_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-14,mirror,3.0,nemar_zarr,sub-14/eeg/sub-14_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-14,relax,1.0,nemar_zarr,sub-14/eeg/sub-14_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-14,relax,2.0,nemar_zarr,sub-14/eeg/sub-14_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-14,relax,3.0,nemar_zarr,sub-14/eeg/sub-14_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-15,arithmetic,1.0,nemar_zarr,sub-15/eeg/sub-15_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-15,arithmetic,2.0,nemar_zarr,sub-15/eeg/sub-15_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-15,arithmetic,3.0,nemar_zarr,sub-15/eeg/sub-15_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-15,mirror,1.0,nemar_zarr,sub-15/eeg/sub-15_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-15,mirror,2.0,nemar_zarr,sub-15/eeg/sub-15_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-15,mirror,3.0,nemar_zarr,sub-15/eeg/sub-15_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-15,relax,1.0,nemar_zarr,sub-15/eeg/sub-15_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-15,relax,2.0,nemar_zarr,sub-15/eeg/sub-15_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-15,relax,3.0,nemar_zarr,sub-15/eeg/sub-15_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-16,arithmetic,1.0,nemar_zarr,sub-16/eeg/sub-16_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-16,arithmetic,2.0,nemar_zarr,sub-16/eeg/sub-16_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-16,arithmetic,3.0,nemar_zarr,sub-16/eeg/sub-16_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-16,mirror,1.0,nemar_zarr,sub-16/eeg/sub-16_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-16,mirror,2.0,nemar_zarr,sub-16/eeg/sub-16_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-16,mirror,3.0,nemar_zarr,sub-16/eeg/sub-16_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-16,relax,1.0,nemar_zarr,sub-16/eeg/sub-16_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-16,relax,2.0,nemar_zarr,sub-16/eeg/sub-16_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-16,relax,3.0,nemar_zarr,sub-16/eeg/sub-16_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-17,arithmetic,1.0,nemar_zarr,sub-17/eeg/sub-17_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-17,arithmetic,2.0,nemar_zarr,sub-17/eeg/sub-17_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-17,arithmetic,3.0,nemar_zarr,sub-17/eeg/sub-17_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-17,mirror,1.0,nemar_zarr,sub-17/eeg/sub-17_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-17,mirror,2.0,nemar_zarr,sub-17/eeg/sub-17_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-17,mirror,3.0,nemar_zarr,sub-17/eeg/sub-17_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-17,relax,1.0,nemar_zarr,sub-17/eeg/sub-17_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-17,relax,2.0,nemar_zarr,sub-17/eeg/sub-17_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-17,relax,3.0,nemar_zarr,sub-17/eeg/sub-17_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-18,arithmetic,1.0,nemar_zarr,sub-18/eeg/sub-18_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-18,arithmetic,2.0,nemar_zarr,sub-18/eeg/sub-18_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-18,arithmetic,3.0,nemar_zarr,sub-18/eeg/sub-18_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-18,mirror,1.0,nemar_zarr,sub-18/eeg/sub-18_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-18,mirror,2.0,nemar_zarr,sub-18/eeg/sub-18_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-18,mirror,3.0,nemar_zarr,sub-18/eeg/sub-18_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-18,relax,1.0,nemar_zarr,sub-18/eeg/sub-18_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-18,relax,2.0,nemar_zarr,sub-18/eeg/sub-18_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-18,relax,3.0,nemar_zarr,sub-18/eeg/sub-18_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-19,arithmetic,1.0,nemar_zarr,sub-19/eeg/sub-19_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-19,arithmetic,2.0,nemar_zarr,sub-19/eeg/sub-19_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-19,arithmetic,3.0,nemar_zarr,sub-19/eeg/sub-19_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-19,mirror,1.0,nemar_zarr,sub-19/eeg/sub-19_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-19,mirror,2.0,nemar_zarr,sub-19/eeg/sub-19_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-19,mirror,3.0,nemar_zarr,sub-19/eeg/sub-19_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-19,relax,1.0,nemar_zarr,sub-19/eeg/sub-19_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-19,relax,2.0,nemar_zarr,sub-19/eeg/sub-19_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-19,relax,3.0,nemar_zarr,sub-19/eeg/sub-19_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-20,arithmetic,1.0,nemar_zarr,sub-20/eeg/sub-20_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-20,arithmetic,2.0,nemar_zarr,sub-20/eeg/sub-20_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-20,arithmetic,3.0,nemar_zarr,sub-20/eeg/sub-20_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-20,mirror,1.0,nemar_zarr,sub-20/eeg/sub-20_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-20,mirror,2.0,nemar_zarr,sub-20/eeg/sub-20_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-20,mirror,3.0,nemar_zarr,sub-20/eeg/sub-20_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-20,relax,1.0,nemar_zarr,sub-20/eeg/sub-20_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-20,relax,2.0,nemar_zarr,sub-20/eeg/sub-20_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-20,relax,3.0,nemar_zarr,sub-20/eeg/sub-20_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-21,arithmetic,1.0,nemar_zarr,sub-21/eeg/sub-21_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-21,arithmetic,2.0,nemar_zarr,sub-21/eeg/sub-21_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-21,arithmetic,3.0,nemar_zarr,sub-21/eeg/sub-21_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-21,mirror,1.0,nemar_zarr,sub-21/eeg/sub-21_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-21,mirror,2.0,nemar_zarr,sub-21/eeg/sub-21_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-21,mirror,3.0,nemar_zarr,sub-21/eeg/sub-21_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-21,relax,1.0,nemar_zarr,sub-21/eeg/sub-21_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-21,relax,2.0,nemar_zarr,sub-21/eeg/sub-21_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-21,relax,3.0,nemar_zarr,sub-21/eeg/sub-21_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-22,arithmetic,1.0,nemar_zarr,sub-22/eeg/sub-22_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-22,arithmetic,2.0,nemar_zarr,sub-22/eeg/sub-22_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-22,arithmetic,3.0,nemar_zarr,sub-22/eeg/sub-22_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-22,mirror,1.0,nemar_zarr,sub-22/eeg/sub-22_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-22,mirror,2.0,nemar_zarr,sub-22/eeg/sub-22_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-22,mirror,3.0,nemar_zarr,sub-22/eeg/sub-22_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-22,relax,1.0,nemar_zarr,sub-22/eeg/sub-22_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-22,relax,2.0,nemar_zarr,sub-22/eeg/sub-22_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-22,relax,3.0,nemar_zarr,sub-22/eeg/sub-22_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-23,arithmetic,1.0,nemar_zarr,sub-23/eeg/sub-23_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-23,arithmetic,2.0,nemar_zarr,sub-23/eeg/sub-23_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-23,arithmetic,3.0,nemar_zarr,sub-23/eeg/sub-23_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-23,mirror,1.0,nemar_zarr,sub-23/eeg/sub-23_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-23,mirror,2.0,nemar_zarr,sub-23/eeg/sub-23_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-23,mirror,3.0,nemar_zarr,sub-23/eeg/sub-23_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-23,relax,1.0,nemar_zarr,sub-23/eeg/sub-23_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-23,relax,2.0,nemar_zarr,sub-23/eeg/sub-23_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-23,relax,3.0,nemar_zarr,sub-23/eeg/sub-23_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-24,arithmetic,1.0,nemar_zarr,sub-24/eeg/sub-24_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-24,arithmetic,2.0,nemar_zarr,sub-24/eeg/sub-24_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-24,arithmetic,3.0,nemar_zarr,sub-24/eeg/sub-24_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-24,mirror,1.0,nemar_zarr,sub-24/eeg/sub-24_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-24,mirror,2.0,nemar_zarr,sub-24/eeg/sub-24_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-24,mirror,3.0,nemar_zarr,sub-24/eeg/sub-24_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-24,relax,1.0,nemar_zarr,sub-24/eeg/sub-24_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-24,relax,2.0,nemar_zarr,sub-24/eeg/sub-24_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-24,relax,3.0,nemar_zarr,sub-24/eeg/sub-24_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-25,arithmetic,1.0,nemar_zarr,sub-25/eeg/sub-25_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-25,arithmetic,2.0,nemar_zarr,sub-25/eeg/sub-25_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-25,arithmetic,3.0,nemar_zarr,sub-25/eeg/sub-25_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-25,mirror,1.0,nemar_zarr,sub-25/eeg/sub-25_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-25,mirror,2.0,nemar_zarr,sub-25/eeg/sub-25_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-25,mirror,3.0,nemar_zarr,sub-25/eeg/sub-25_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-25,relax,1.0,nemar_zarr,sub-25/eeg/sub-25_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-25,relax,2.0,nemar_zarr,sub-25/eeg/sub-25_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-25,relax,3.0,nemar_zarr,sub-25/eeg/sub-25_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-26,arithmetic,1.0,nemar_zarr,sub-26/eeg/sub-26_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-26,arithmetic,2.0,nemar_zarr,sub-26/eeg/sub-26_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-26,arithmetic,3.0,nemar_zarr,sub-26/eeg/sub-26_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-26,mirror,1.0,nemar_zarr,sub-26/eeg/sub-26_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-26,mirror,2.0,nemar_zarr,sub-26/eeg/sub-26_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-26,mirror,3.0,nemar_zarr,sub-26/eeg/sub-26_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-26,relax,1.0,nemar_zarr,sub-26/eeg/sub-26_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-26,relax,2.0,nemar_zarr,sub-26/eeg/sub-26_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-26,relax,3.0,nemar_zarr,sub-26/eeg/sub-26_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-27,arithmetic,1.0,nemar_zarr,sub-27/eeg/sub-27_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-27,arithmetic,2.0,nemar_zarr,sub-27/eeg/sub-27_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-27,arithmetic,3.0,nemar_zarr,sub-27/eeg/sub-27_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-27,mirror,1.0,nemar_zarr,sub-27/eeg/sub-27_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-27,mirror,2.0,nemar_zarr,sub-27/eeg/sub-27_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-27,mirror,3.0,nemar_zarr,sub-27/eeg/sub-27_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-27,relax,1.0,nemar_zarr,sub-27/eeg/sub-27_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-27,relax,2.0,nemar_zarr,sub-27/eeg/sub-27_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-27,relax,3.0,nemar_zarr,sub-27/eeg/sub-27_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-28,arithmetic,1.0,nemar_zarr,sub-28/eeg/sub-28_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-28,arithmetic,2.0,nemar_zarr,sub-28/eeg/sub-28_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-28,arithmetic,3.0,nemar_zarr,sub-28/eeg/sub-28_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-28,mirror,1.0,nemar_zarr,sub-28/eeg/sub-28_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-28,mirror,2.0,nemar_zarr,sub-28/eeg/sub-28_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-28,mirror,3.0,nemar_zarr,sub-28/eeg/sub-28_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-28,relax,1.0,nemar_zarr,sub-28/eeg/sub-28_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-28,relax,2.0,nemar_zarr,sub-28/eeg/sub-28_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-28,relax,3.0,nemar_zarr,sub-28/eeg/sub-28_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-29,arithmetic,1.0,nemar_zarr,sub-29/eeg/sub-29_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-29,arithmetic,2.0,nemar_zarr,sub-29/eeg/sub-29_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-29,arithmetic,3.0,nemar_zarr,sub-29/eeg/sub-29_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-29,mirror,1.0,nemar_zarr,sub-29/eeg/sub-29_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-29,mirror,2.0,nemar_zarr,sub-29/eeg/sub-29_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-29,mirror,3.0,nemar_zarr,sub-29/eeg/sub-29_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-29,relax,1.0,nemar_zarr,sub-29/eeg/sub-29_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-29,relax,2.0,nemar_zarr,sub-29/eeg/sub-29_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-29,relax,3.0,nemar_zarr,sub-29/eeg/sub-29_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-30,arithmetic,1.0,nemar_zarr,sub-30/eeg/sub-30_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-30,arithmetic,2.0,nemar_zarr,sub-30/eeg/sub-30_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-30,arithmetic,3.0,nemar_zarr,sub-30/eeg/sub-30_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-30,mirror,1.0,nemar_zarr,sub-30/eeg/sub-30_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-30,mirror,2.0,nemar_zarr,sub-30/eeg/sub-30_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-30,mirror,3.0,nemar_zarr,sub-30/eeg/sub-30_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-30,relax,1.0,nemar_zarr,sub-30/eeg/sub-30_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-30,relax,2.0,nemar_zarr,sub-30/eeg/sub-30_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-30,relax,3.0,nemar_zarr,sub-30/eeg/sub-30_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-31,arithmetic,1.0,nemar_zarr,sub-31/eeg/sub-31_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-31,arithmetic,2.0,nemar_zarr,sub-31/eeg/sub-31_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-31,arithmetic,3.0,nemar_zarr,sub-31/eeg/sub-31_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-31,mirror,1.0,nemar_zarr,sub-31/eeg/sub-31_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-31,mirror,2.0,nemar_zarr,sub-31/eeg/sub-31_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-31,mirror,3.0,nemar_zarr,sub-31/eeg/sub-31_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-31,relax,1.0,nemar_zarr,sub-31/eeg/sub-31_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-31,relax,2.0,nemar_zarr,sub-31/eeg/sub-31_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-31,relax,3.0,nemar_zarr,sub-31/eeg/sub-31_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-32,arithmetic,1.0,nemar_zarr,sub-32/eeg/sub-32_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-32,arithmetic,2.0,nemar_zarr,sub-32/eeg/sub-32_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-32,arithmetic,3.0,nemar_zarr,sub-32/eeg/sub-32_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-32,mirror,1.0,nemar_zarr,sub-32/eeg/sub-32_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-32,mirror,2.0,nemar_zarr,sub-32/eeg/sub-32_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-32,mirror,3.0,nemar_zarr,sub-32/eeg/sub-32_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-32,relax,1.0,nemar_zarr,sub-32/eeg/sub-32_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-32,relax,2.0,nemar_zarr,sub-32/eeg/sub-32_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-32,relax,3.0,nemar_zarr,sub-32/eeg/sub-32_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-33,arithmetic,1.0,nemar_zarr,sub-33/eeg/sub-33_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-33,arithmetic,2.0,nemar_zarr,sub-33/eeg/sub-33_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-33,arithmetic,3.0,nemar_zarr,sub-33/eeg/sub-33_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-33,mirror,1.0,nemar_zarr,sub-33/eeg/sub-33_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-33,mirror,2.0,nemar_zarr,sub-33/eeg/sub-33_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-33,mirror,3.0,nemar_zarr,sub-33/eeg/sub-33_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-33,relax,1.0,nemar_zarr,sub-33/eeg/sub-33_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-33,relax,2.0,nemar_zarr,sub-33/eeg/sub-33_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-33,relax,3.0,nemar_zarr,sub-33/eeg/sub-33_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-34,arithmetic,1.0,nemar_zarr,sub-34/eeg/sub-34_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-34,arithmetic,2.0,nemar_zarr,sub-34/eeg/sub-34_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-34,arithmetic,3.0,nemar_zarr,sub-34/eeg/sub-34_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-34,mirror,1.0,nemar_zarr,sub-34/eeg/sub-34_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-34,mirror,2.0,nemar_zarr,sub-34/eeg/sub-34_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-34,mirror,3.0,nemar_zarr,sub-34/eeg/sub-34_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-34,relax,1.0,nemar_zarr,sub-34/eeg/sub-34_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-34,relax,2.0,nemar_zarr,sub-34/eeg/sub-34_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-34,relax,3.0,nemar_zarr,sub-34/eeg/sub-34_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-35,arithmetic,1.0,nemar_zarr,sub-35/eeg/sub-35_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-35,arithmetic,2.0,nemar_zarr,sub-35/eeg/sub-35_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-35,arithmetic,3.0,nemar_zarr,sub-35/eeg/sub-35_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-35,mirror,1.0,nemar_zarr,sub-35/eeg/sub-35_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-35,mirror,2.0,nemar_zarr,sub-35/eeg/sub-35_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-35,mirror,3.0,nemar_zarr,sub-35/eeg/sub-35_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-35,relax,1.0,nemar_zarr,sub-35/eeg/sub-35_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-35,relax,2.0,nemar_zarr,sub-35/eeg/sub-35_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-35,relax,3.0,nemar_zarr,sub-35/eeg/sub-35_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-36,arithmetic,1.0,nemar_zarr,sub-36/eeg/sub-36_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-36,arithmetic,2.0,nemar_zarr,sub-36/eeg/sub-36_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-36,arithmetic,3.0,nemar_zarr,sub-36/eeg/sub-36_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-36,mirror,1.0,nemar_zarr,sub-36/eeg/sub-36_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-36,mirror,2.0,nemar_zarr,sub-36/eeg/sub-36_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-36,mirror,3.0,nemar_zarr,sub-36/eeg/sub-36_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-36,relax,1.0,nemar_zarr,sub-36/eeg/sub-36_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-36,relax,2.0,nemar_zarr,sub-36/eeg/sub-36_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-36,relax,3.0,nemar_zarr,sub-36/eeg/sub-36_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-37,arithmetic,1.0,nemar_zarr,sub-37/eeg/sub-37_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-37,arithmetic,2.0,nemar_zarr,sub-37/eeg/sub-37_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-37,arithmetic,3.0,nemar_zarr,sub-37/eeg/sub-37_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-37,mirror,1.0,nemar_zarr,sub-37/eeg/sub-37_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-37,mirror,2.0,nemar_zarr,sub-37/eeg/sub-37_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-37,mirror,3.0,nemar_zarr,sub-37/eeg/sub-37_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-37,relax,1.0,nemar_zarr,sub-37/eeg/sub-37_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-37,relax,2.0,nemar_zarr,sub-37/eeg/sub-37_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-37,relax,3.0,nemar_zarr,sub-37/eeg/sub-37_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-38,arithmetic,1.0,nemar_zarr,sub-38/eeg/sub-38_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-38,arithmetic,2.0,nemar_zarr,sub-38/eeg/sub-38_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-38,arithmetic,3.0,nemar_zarr,sub-38/eeg/sub-38_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-38,mirror,1.0,nemar_zarr,sub-38/eeg/sub-38_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-38,mirror,2.0,nemar_zarr,sub-38/eeg/sub-38_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-38,mirror,3.0,nemar_zarr,sub-38/eeg/sub-38_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-38,relax,1.0,nemar_zarr,sub-38/eeg/sub-38_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-38,relax,2.0,nemar_zarr,sub-38/eeg/sub-38_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-38,relax,3.0,nemar_zarr,sub-38/eeg/sub-38_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-39,arithmetic,1.0,nemar_zarr,sub-39/eeg/sub-39_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-39,arithmetic,2.0,nemar_zarr,sub-39/eeg/sub-39_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-39,arithmetic,3.0,nemar_zarr,sub-39/eeg/sub-39_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-39,mirror,1.0,nemar_zarr,sub-39/eeg/sub-39_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-39,mirror,2.0,nemar_zarr,sub-39/eeg/sub-39_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-39,mirror,3.0,nemar_zarr,sub-39/eeg/sub-39_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-39,relax,1.0,nemar_zarr,sub-39/eeg/sub-39_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-39,relax,2.0,nemar_zarr,sub-39/eeg/sub-39_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-39,relax,3.0,nemar_zarr,sub-39/eeg/sub-39_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-40,arithmetic,1.0,nemar_zarr,sub-40/eeg/sub-40_task-arithmetic_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-40,arithmetic,2.0,nemar_zarr,sub-40/eeg/sub-40_task-arithmetic_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-40,arithmetic,3.0,nemar_zarr,sub-40/eeg/sub-40_task-arithmetic_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-40,mirror,1.0,nemar_zarr,sub-40/eeg/sub-40_task-mirror_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-40,mirror,2.0,nemar_zarr,sub-40/eeg/sub-40_task-mirror_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-40,mirror,3.0,nemar_zarr,sub-40/eeg/sub-40_task-mirror_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-40,relax,1.0,nemar_zarr,sub-40/eeg/sub-40_task-relax_run-01_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-40,relax,2.0,nemar_zarr,sub-40/eeg/sub-40_task-relax_run-02_eeg.vhdr,128.0,32,6,CC-BY-4.0
+SAM40,sub-40,relax,3.0,nemar_zarr,sub-40/eeg/sub-40_task-relax_run-03_eeg.vhdr,128.0,32,6,CC-BY-4.0
+Shin2017B,sub-1,ses-0imagery,0.0,nemar_zarr,sub-1/ses-0imagery/eeg/sub-1_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-1,ses-1arithmetic,0.0,nemar_zarr,sub-1/ses-1arithmetic/eeg/sub-1_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-10,ses-0imagery,0.0,nemar_zarr,sub-10/ses-0imagery/eeg/sub-10_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-10,ses-1arithmetic,0.0,nemar_zarr,sub-10/ses-1arithmetic/eeg/sub-10_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-11,ses-0imagery,0.0,nemar_zarr,sub-11/ses-0imagery/eeg/sub-11_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-11,ses-1arithmetic,0.0,nemar_zarr,sub-11/ses-1arithmetic/eeg/sub-11_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-12,ses-0imagery,0.0,nemar_zarr,sub-12/ses-0imagery/eeg/sub-12_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-12,ses-1arithmetic,0.0,nemar_zarr,sub-12/ses-1arithmetic/eeg/sub-12_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-13,ses-0imagery,0.0,nemar_zarr,sub-13/ses-0imagery/eeg/sub-13_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-13,ses-1arithmetic,0.0,nemar_zarr,sub-13/ses-1arithmetic/eeg/sub-13_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-14,ses-0imagery,0.0,nemar_zarr,sub-14/ses-0imagery/eeg/sub-14_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-14,ses-1arithmetic,0.0,nemar_zarr,sub-14/ses-1arithmetic/eeg/sub-14_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-15,ses-0imagery,0.0,nemar_zarr,sub-15/ses-0imagery/eeg/sub-15_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-15,ses-1arithmetic,0.0,nemar_zarr,sub-15/ses-1arithmetic/eeg/sub-15_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-16,ses-0imagery,0.0,nemar_zarr,sub-16/ses-0imagery/eeg/sub-16_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-16,ses-1arithmetic,0.0,nemar_zarr,sub-16/ses-1arithmetic/eeg/sub-16_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-17,ses-0imagery,0.0,nemar_zarr,sub-17/ses-0imagery/eeg/sub-17_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-17,ses-1arithmetic,0.0,nemar_zarr,sub-17/ses-1arithmetic/eeg/sub-17_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-18,ses-0imagery,0.0,nemar_zarr,sub-18/ses-0imagery/eeg/sub-18_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-18,ses-1arithmetic,0.0,nemar_zarr,sub-18/ses-1arithmetic/eeg/sub-18_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-19,ses-0imagery,0.0,nemar_zarr,sub-19/ses-0imagery/eeg/sub-19_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-19,ses-1arithmetic,0.0,nemar_zarr,sub-19/ses-1arithmetic/eeg/sub-19_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-2,ses-0imagery,0.0,nemar_zarr,sub-2/ses-0imagery/eeg/sub-2_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-2,ses-1arithmetic,0.0,nemar_zarr,sub-2/ses-1arithmetic/eeg/sub-2_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-20,ses-0imagery,0.0,nemar_zarr,sub-20/ses-0imagery/eeg/sub-20_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-20,ses-1arithmetic,0.0,nemar_zarr,sub-20/ses-1arithmetic/eeg/sub-20_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-21,ses-0imagery,0.0,nemar_zarr,sub-21/ses-0imagery/eeg/sub-21_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-21,ses-1arithmetic,0.0,nemar_zarr,sub-21/ses-1arithmetic/eeg/sub-21_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-22,ses-0imagery,0.0,nemar_zarr,sub-22/ses-0imagery/eeg/sub-22_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-22,ses-1arithmetic,0.0,nemar_zarr,sub-22/ses-1arithmetic/eeg/sub-22_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-23,ses-0imagery,0.0,nemar_zarr,sub-23/ses-0imagery/eeg/sub-23_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-23,ses-1arithmetic,0.0,nemar_zarr,sub-23/ses-1arithmetic/eeg/sub-23_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-24,ses-0imagery,0.0,nemar_zarr,sub-24/ses-0imagery/eeg/sub-24_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-24,ses-1arithmetic,0.0,nemar_zarr,sub-24/ses-1arithmetic/eeg/sub-24_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-25,ses-0imagery,0.0,nemar_zarr,sub-25/ses-0imagery/eeg/sub-25_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-25,ses-1arithmetic,0.0,nemar_zarr,sub-25/ses-1arithmetic/eeg/sub-25_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-26,ses-0imagery,0.0,nemar_zarr,sub-26/ses-0imagery/eeg/sub-26_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-26,ses-1arithmetic,0.0,nemar_zarr,sub-26/ses-1arithmetic/eeg/sub-26_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-27,ses-0imagery,0.0,nemar_zarr,sub-27/ses-0imagery/eeg/sub-27_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-27,ses-1arithmetic,0.0,nemar_zarr,sub-27/ses-1arithmetic/eeg/sub-27_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-28,ses-0imagery,0.0,nemar_zarr,sub-28/ses-0imagery/eeg/sub-28_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-28,ses-1arithmetic,0.0,nemar_zarr,sub-28/ses-1arithmetic/eeg/sub-28_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-29,ses-0imagery,0.0,nemar_zarr,sub-29/ses-0imagery/eeg/sub-29_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-29,ses-1arithmetic,0.0,nemar_zarr,sub-29/ses-1arithmetic/eeg/sub-29_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-3,ses-0imagery,0.0,nemar_zarr,sub-3/ses-0imagery/eeg/sub-3_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-3,ses-1arithmetic,0.0,nemar_zarr,sub-3/ses-1arithmetic/eeg/sub-3_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-4,ses-0imagery,0.0,nemar_zarr,sub-4/ses-0imagery/eeg/sub-4_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-4,ses-1arithmetic,0.0,nemar_zarr,sub-4/ses-1arithmetic/eeg/sub-4_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-5,ses-0imagery,0.0,nemar_zarr,sub-5/ses-0imagery/eeg/sub-5_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-5,ses-1arithmetic,0.0,nemar_zarr,sub-5/ses-1arithmetic/eeg/sub-5_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-6,ses-0imagery,0.0,nemar_zarr,sub-6/ses-0imagery/eeg/sub-6_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-6,ses-1arithmetic,0.0,nemar_zarr,sub-6/ses-1arithmetic/eeg/sub-6_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-7,ses-0imagery,0.0,nemar_zarr,sub-7/ses-0imagery/eeg/sub-7_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-7,ses-1arithmetic,0.0,nemar_zarr,sub-7/ses-1arithmetic/eeg/sub-7_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-8,ses-0imagery,0.0,nemar_zarr,sub-8/ses-0imagery/eeg/sub-8_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-8,ses-1arithmetic,0.0,nemar_zarr,sub-8/ses-1arithmetic/eeg/sub-8_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-9,ses-0imagery,0.0,nemar_zarr,sub-9/ses-0imagery/eeg/sub-9_ses-0imagery_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
+Shin2017B,sub-9,ses-1arithmetic,0.0,nemar_zarr,sub-9/ses-1arithmetic/eeg/sub-9_ses-1arithmetic_task-imagery_run-0_eeg.vhdr,200.0,30,40,GPL-3.0 (NEMAR metadata; verify with authors)
