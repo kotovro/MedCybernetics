@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-21T08:16:14.379557+00:00",
+  "settings": {
+    "draws": 300,
+    "tune": 300,
+    "chains": 2,
+    "cores": 1,
+    "sim_trials": 1000,
+    "seed": 2026,
+    "sampler": null
+  },
+  "simulation_recovery": [
+    {
+      "parameter": "v",
+      "true_value": 0.5,
+      "mean": 0.5367987088801587,
+      "sd": 0.0326014015600403,
+      "q2.5": 0.47408689030793494,
+      "q97.5": 0.6056147269826287
+    },
+    {
+      "parameter": "a",
+      "true_value": 1.5,
+      "mean": 1.4858047916956054,
+      "sd": 0.026230966085991906,
+      "q2.5": 1.434034175961921,
+      "q97.5": 1.537050548941859
+    },
+    {
+      "parameter": "z",
+      "true_value": 0.5,
+      "mean": 0.4875981254503987,
+      "sd": 0.013175319529684114,
+      "q2.5": 0.4628859040372354,
+      "q97.5": 0.5121770132366908
+    },
+    {
+      "parameter": "t",
+      "true_value": 0.5,
+      "mean": 0.4835265237629337,
+      "sd": 0.02026506461713467,
+      "q2.5": 0.44526623259058035,
+      "q97.5": 0.5200085016845988
+    }
+  ],
+  "model_comparison": [
+    {
+      "model": "base",
+      "rank": 0,
+      "elpd_diff": 0.0,
+      "dse": 0.0,
+      "p_worse": NaN,
+      "diag_diff": "",
+      "diag_elpd": "",
+      "p": 5.4,
+      "elpd": -6300.0,
+      "se": 54.0,
+      "weight": 1.0
+    },
+    {
+      "model": "theta_on_v",
+      "rank": 1,
+      "elpd_diff": -0.2,
+      "dse": 0.44,
+      "p_worse": 0.71,
+      "diag_diff": "|elpd_diff| < 4",
+      "diag_elpd": "",
+      "p": 5.7,
+      "elpd": -6300.0,
+      "se": 54.0,
+      "weight": 0.0
+    }
+  ],
+  "covariate_posterior_variables": [
+    "v_theta"
+  ]
+}
