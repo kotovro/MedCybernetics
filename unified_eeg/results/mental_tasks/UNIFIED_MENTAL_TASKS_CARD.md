@@ -70,6 +70,30 @@ SAM 40 + ds007262, образные — из SAM 40 + Visual Imagery. Leave-one-
 0.19–0.28; recall образных на Visual Imagery 0.00. Это sanity-check, а не
 бенчмарк. Чистый контраст — только внутри SAM 40 (40 человек, 40/40 классов).
 
+## RandomForest sweep
+
+`rf_mental_tasks.py` — 41 конфигурация (criterion, max_features, min_samples_leaf,
+max_depth, min_samples_split, class_weight, bootstrap, n_estimators), 5-кратный
+`StratifiedGroupKFold` по испытуемым; top-3 конфигурации дополнительно проверены
+LOSO. Основной набор признаков — 142 scale-free (relative power + coherence).
+
+- **SAM 40, чистый контраст:** лучший — `entropy`, `max_features=log2`,
+  `min_samples_leaf=1`, `class_weight=balanced_subsample`, **600 деревьев**:
+  macro-F1 **0.585 ± 0.021**, balanced accuracy **0.587**, AUC **0.607**.
+  При 300 деревьях — 0.581; LOSO top-3 — 0.560–0.575.
+- **SAM 40 по наборам признаков:** scale_free 0.581, connectivity 0.570,
+  all 0.558, power 0.532.
+- **Pooled, 80 человек:** лучшее по F1 — `entropy`, `sqrt`, leaf1,
+  balanced_subsample, 300 деревьев, **all 168 признаков**: macro-F1 **0.804**,
+  AUC **0.916**. На scale-free — 0.794 / 0.906. Pooled-числа читать как
+  «есть датасетный shortcut», а не как качество распознавания задач.
+- LOSO top-3 pooled — 0.790–0.792 по macro-F1, но LOSO здесь не убирает
+  датасетный конфаунд: у 18 и 22 испытуемых только один класс.
+
+Файлы: `rf/rf_mental_tasks_results.csv`, `rf/rf_mental_tasks_report.json`,
+`rf/rf_oof_sam40.csv`, `rf/rf_oof_pooled.csv`,
+`rf/rf_feature_importance_{sam40,pooled}.csv`.
+
 ## Ограничения
 
 - SAM 40 mirror — распознавание зеркальных изображений, а не mental rotation;

@@ -35,7 +35,12 @@
 ```bash
 python unified_eeg/build_mental_tasks.py --workers 6
 python unified_eeg/analyze_mental_tasks.py
+python unified_eeg/rf_mental_tasks.py
 ```
+
+RF-прогон: 41 конфигурация на двух представлениях (SAM40 и pooled), 5-кратный
+StratifiedGroupKFold и LOSO для top-3; результаты — в
+`results/mental_tasks/rf/`.
 
 ## Файлы
 
