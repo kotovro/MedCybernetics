@@ -11,13 +11,43 @@
     "classifiers": [
       "random_forest",
       "svm_rbf",
-      "logistic"
+      "logistic",
+      "ivanitsky_pattern_associator",
+      "ivanitsky_linear_system"
     ],
     "caveat": "The source has no arithmetic; this is a healthy mental-rotation check, not an arithmetic-vs-rotation replication."
   },
   "n_windows": 9690,
   "n_subjects": 19,
   "summary": [
+    {
+      "classifier": "ivanitsky_linear_system",
+      "n_subjects": 19,
+      "accuracy_mean": 0.6810113519091847,
+      "accuracy_std": 0.08109858237909001,
+      "macro_f1_mean": 0.6795915253021143,
+      "macro_f1_std": 0.08144324914620925,
+      "balanced_accuracy_mean": 0.6810113519091846,
+      "auc_mean": 0.7259329407717678,
+      "accuracy_pooled": 0.6810113519091847,
+      "macro_f1_pooled": 0.6808712931114054,
+      "balanced_accuracy_pooled": 0.6810113519091847,
+      "auc_pooled": 0.7199036807705539
+    },
+    {
+      "classifier": "ivanitsky_pattern_associator",
+      "n_subjects": 19,
+      "accuracy_mean": 0.7760577915376676,
+      "accuracy_std": 0.1600714562170989,
+      "macro_f1_mean": 0.7745703374409134,
+      "macro_f1_std": 0.1613900087932667,
+      "balanced_accuracy_mean": 0.7760577915376676,
+      "auc_mean": 0.8173496023796516,
+      "accuracy_pooled": 0.7760577915376677,
+      "macro_f1_pooled": 0.7759734643518106,
+      "balanced_accuracy_pooled": 0.7760577915376676,
+      "auc_pooled": 0.837041879268681
+    },
     {
       "classifier": "logistic",
       "n_subjects": 19,
@@ -61,5 +91,5 @@
       "auc_pooled": 0.8398300887896303
     }
   ],
-  "elapsed_seconds": 262.5
+  "elapsed_seconds": 89.3
 }

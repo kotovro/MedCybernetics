@@ -10,7 +10,9 @@
     "classifiers": [
       "random_forest",
       "svm_rbf",
-      "logistic"
+      "logistic",
+      "ivanitsky_pattern_associator",
+      "ivanitsky_linear_system"
     ],
     "rf": {
       "n_estimators": 600,
@@ -32,6 +34,34 @@
   "n_windows": 4800,
   "n_subjects": 40,
   "summary": [
+    {
+      "classifier": "ivanitsky_linear_system",
+      "n_subjects": 40,
+      "accuracy_mean": 0.6212500000000001,
+      "accuracy_std": 0.12112880173470969,
+      "macro_f1_mean": 0.6184289804008885,
+      "macro_f1_std": 0.12173461977680626,
+      "balanced_accuracy_mean": 0.6212500000000001,
+      "auc_mean": 0.6688194444444445,
+      "accuracy_pooled": 0.62125,
+      "macro_f1_pooled": 0.6212457916199069,
+      "balanced_accuracy_pooled": 0.6212500000000001,
+      "auc_pooled": 0.6680815972222223
+    },
+    {
+      "classifier": "ivanitsky_pattern_associator",
+      "n_subjects": 40,
+      "accuracy_mean": 0.666875,
+      "accuracy_std": 0.11558545851175751,
+      "macro_f1_mean": 0.6641042194565726,
+      "macro_f1_std": 0.11741092027440718,
+      "balanced_accuracy_mean": 0.666875,
+      "auc_mean": 0.7164861111111112,
+      "accuracy_pooled": 0.666875,
+      "macro_f1_pooled": 0.6668697803815415,
+      "balanced_accuracy_pooled": 0.666875,
+      "auc_pooled": 0.7177333333333333
+    },
     {
       "classifier": "logistic",
       "n_subjects": 40,
@@ -75,5 +105,5 @@
       "auc_pooled": 0.7142392361111111
     }
   ],
-  "elapsed_seconds": 127.7
+  "elapsed_seconds": 138.7
 }

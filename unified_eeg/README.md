@@ -52,14 +52,21 @@ python unified_eeg/within_subject_mental_rotation.py
 - `within_subject_sam40.py` — SAM40, 40 человек, 6-с окна с шагом 1 с, 14
   каналов Иваницкого, 5–20 Гц, лог-мощности + 273 кросс-корреляции, 329
   признаков, leave-one-run-out; RF/SVM/логистическая регрессия: ~0.66–0.67
-  accuracy.
+  accuracy; Ivanitsky Pattern Associator ~0.667, linear system (pseudoinverse)
+  ~0.621.
 - `within_subject_mental_rotation.py` — Hoffmann & Falkenstein (NEMAR nm001802),
   19 здоровых, mental rotation vs flanker, те же признаки и протокол:
-  ~0.74–0.79 accuracy. Это не arithmetic-vs-rotation: в здоровом наборе
-  арифметики нет; BNCI с arithmetic+rotation — 9 пациентов и CC-BY-NC-ND.
+  logistic ~0.790, Pattern Associator ~0.776, linear system ~0.681.
+  Это не arithmetic-vs-rotation: в здоровом наборе арифметики нет; BNCI с
+  arithmetic+rotation — 9 пациентов и CC-BY-NC-ND.
 
 Подробности: `results/within_subject_sam40/REPORT.md` и
 `results/within_subject_mental_rotation/REPORT.md`.
+
+Within-subject на всех 80 человеках невозможен: ds007262 содержит только
+арифметику, VisualImagery — только образы; оба класса в одном человеке есть
+только в SAM40. Поэтому within-subject как у Иваницкого — это SAM40 (40
+человек) и отдельная mental-rotation проверка (19 человек).
 
 ## Файлы
 

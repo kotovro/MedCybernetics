@@ -23,8 +23,12 @@ Mean over 40 subjects (std in parentheses); AUC is from per-subject OOF probabil
 | Logistic regression | 0.668 (0.117) | 0.665 (0.119) | 0.718 |
 | RBF-SVM | 0.670 (0.113) | 0.665 (0.116) | 0.714 |
 | RandomForest | 0.659 (0.120) | 0.656 (0.123) | 0.705 |
+| Ivanitsky Pattern Associator (sigmoid, delta rule, 1000 epochs) | 0.667 (0.116) | 0.664 (0.117) | 0.716 |
+| Ivanitsky linear system (pseudoinverse, one-hot) | 0.621 (0.121) | 0.618 (0.122) | 0.669 |
 
-Pooled OOF over windows is essentially the same: 0.668 / 0.670 / 0.659 accuracy.
+Pooled OOF over windows is essentially the same. The Pattern Associator is
+numerically on par with logistic/RBF-SVM; the pseudoinverse linear system is
+clearly weaker on this low-data task (40 training windows/class).
 
 ## Interpretation
 
@@ -40,8 +44,9 @@ cross-subject) to **~0.66–0.67**. That is still well below Ivanitsky's
   channels at 200 Hz with 5–20 s epochs;
 - no rest/motor trials are used.
 
-The three classifiers are within ~1 percentage point of each other; the
-SVM/logistic edge over RF is not large relative to the across-subject std.
+The four neural/regularised classifiers are within ~1 percentage point of
+each other; the large differences are only between them and the simple
+pseudoinverse linear system. None approaches 85–90%.
 
 ## Files
 

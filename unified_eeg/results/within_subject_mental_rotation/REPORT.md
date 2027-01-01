@@ -35,6 +35,8 @@ Mean over 19 subjects (std in parentheses).
 | Logistic regression | 0.790 (0.146) | 0.789 (0.148) | 0.834 |
 | RBF-SVM | 0.764 (0.151) | 0.763 (0.152) | 0.829 |
 | RandomForest | 0.743 (0.169) | 0.741 (0.171) | 0.794 |
+| Ivanitsky Pattern Associator | 0.776 (0.160) | 0.775 (0.161) | 0.817 |
+| Ivanitsky linear system | 0.681 (0.081) | 0.680 (0.081) | 0.726 |
 
 ## Interpretation
 

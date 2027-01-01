@@ -99,10 +99,12 @@ LOSO. Основной набор признаков — 142 scale-free (relativ
 - **SAM40**, 6-с окна с шагом 1 с, 14 каналов, 5–20 Гц, 329 признаков
   (лог-мощности + 273 кросс-корреляции), leave-one-run-out, 40 человек:
   logistic 0.668 accuracy / 0.718 AUC, RBF-SVM 0.670 / 0.714,
-  RandomForest 0.659 / 0.705.
+  RandomForest 0.659 / 0.705, Ivanitsky Pattern Associator 0.667 / 0.716,
+  Ivanitsky linear system (pseudoinverse) 0.621 / 0.669.
 - **Mental rotation** (Hoffmann & Falkenstein, NEMAR nm001802), 19 здоровых,
   rotation vs flanker, те же признаки/протокол по 90-с блокам:
-  logistic 0.790 / 0.834, RBF-SVM 0.764 / 0.829, RF 0.743 / 0.794.
+  logistic 0.790 / 0.834, RBF-SVM 0.764 / 0.829, RF 0.743 / 0.794,
+  Ivanitsky Pattern Associator 0.776 / 0.817, linear system 0.681 / 0.726.
   В здоровом наборе нет арифметики; это отдельная проверка spatial-задачи,
   не arithmetic-vs-rotation.
 

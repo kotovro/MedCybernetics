@@ -33,6 +33,7 @@ warnings.filterwarnings("ignore")
 
 from build_unified import load_recording
 from ueeg import datasets, harmonize
+from ueeg.ivanitsky_classifiers import LinearSystemClassifier, PatternAssociator
 from ueeg.ivanitsky_features import compute_recording_features, feature_names
 
 
@@ -56,6 +57,16 @@ def make_models() -> dict[str, Pipeline]:
             ("imputer", SimpleImputer(strategy="median")),
             ("scaler", StandardScaler()),
             ("clf", LogisticRegression(max_iter=5000, C=1.0, class_weight="balanced")),
+        ]),
+        "ivanitsky_pattern_associator": Pipeline([
+            ("imputer", SimpleImputer(strategy="median")),
+            ("scaler", StandardScaler()),
+            ("clf", PatternAssociator(lr=0.01, epochs=1000, random_state=42)),
+        ]),
+        "ivanitsky_linear_system": Pipeline([
+            ("imputer", SimpleImputer(strategy="median")),
+            ("scaler", StandardScaler()),
+            ("clf", LinearSystemClassifier()),
         ]),
     }
 
@@ -200,7 +211,8 @@ def main() -> int:
             "features": "14 Ivanitsky channels, 5-20 Hz; log band power + pairwise zero-lag Pearson cross-correlation",
             "n_features": len(feature_names()),
             "cv": "within-subject leave-one-run-out (3 folds per subject); both tasks share the held-out run",
-            "classifiers": ["random_forest", "svm_rbf", "logistic"],
+            "classifiers": ["random_forest", "svm_rbf", "logistic",
+                            "ivanitsky_pattern_associator", "ivanitsky_linear_system"],
             "rf": {"n_estimators": 600, "criterion": "entropy", "max_features": "log2",
                    "class_weight": "balanced_subsample"},
             "svm": {"kernel": "rbf", "C": 1.0, "gamma": "scale", "class_weight": "balanced"},
