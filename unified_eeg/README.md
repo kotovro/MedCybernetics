@@ -42,6 +42,25 @@ RF-прогон: 41 конфигурация на двух представле�
 StratifiedGroupKFold и LOSO для top-3; результаты — в
 `results/mental_tasks/rf/`.
 
+## Within-subject проверка в духе Иваницкого
+
+```bash
+python unified_eeg/within_subject_sam40.py
+python unified_eeg/within_subject_mental_rotation.py
+```
+
+- `within_subject_sam40.py` — SAM40, 40 человек, 6-с окна с шагом 1 с, 14
+  каналов Иваницкого, 5–20 Гц, лог-мощности + 273 кросс-корреляции, 329
+  признаков, leave-one-run-out; RF/SVM/логистическая регрессия: ~0.66–0.67
+  accuracy.
+- `within_subject_mental_rotation.py` — Hoffmann & Falkenstein (NEMAR nm001802),
+  19 здоровых, mental rotation vs flanker, те же признаки и протокол:
+  ~0.74–0.79 accuracy. Это не arithmetic-vs-rotation: в здоровом наборе
+  арифметики нет; BNCI с arithmetic+rotation — 9 пациентов и CC-BY-NC-ND.
+
+Подробности: `results/within_subject_sam40/REPORT.md` и
+`results/within_subject_mental_rotation/REPORT.md`.
+
 ## Файлы
 
 | Путь | Что |

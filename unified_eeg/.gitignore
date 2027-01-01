@@ -3,5 +3,6 @@ results/parts/
 results_smoke/
 results/build.log
 results/views/
+results/within_subject_*/features.csv
 __pycache__/
 *.pyc

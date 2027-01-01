@@ -1,0 +1,79 @@
+{
+  "protocol": {
+    "dataset": "SAM40",
+    "task_contrast": "arithmetic vs mirror-image recognition",
+    "window_sec": 6.0,
+    "step_sec": 1.0,
+    "features": "14 Ivanitsky channels, 5-20 Hz; log band power + pairwise zero-lag Pearson cross-correlation",
+    "n_features": 329,
+    "cv": "within-subject leave-one-run-out (3 folds per subject); both tasks share the held-out run",
+    "classifiers": [
+      "random_forest",
+      "svm_rbf",
+      "logistic"
+    ],
+    "rf": {
+      "n_estimators": 600,
+      "criterion": "entropy",
+      "max_features": "log2",
+      "class_weight": "balanced_subsample"
+    },
+    "svm": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": "scale",
+      "class_weight": "balanced"
+    },
+    "logistic": {
+      "C": 1.0,
+      "class_weight": "balanced"
+    }
+  },
+  "n_windows": 4800,
+  "n_subjects": 40,
+  "summary": [
+    {
+      "classifier": "logistic",
+      "n_subjects": 40,
+      "accuracy_mean": 0.6683333333333333,
+      "accuracy_std": 0.11668498024760776,
+      "macro_f1_mean": 0.6652818566654016,
+      "macro_f1_std": 0.11885972543447944,
+      "balanced_accuracy_mean": 0.6683333333333333,
+      "auc_mean": 0.7179791666666666,
+      "accuracy_pooled": 0.6683333333333333,
+      "macro_f1_pooled": 0.668328669205244,
+      "balanced_accuracy_pooled": 0.6683333333333333,
+      "auc_pooled": 0.7186291666666667
+    },
+    {
+      "classifier": "random_forest",
+      "n_subjects": 40,
+      "accuracy_mean": 0.659375,
+      "accuracy_std": 0.1195788475587375,
+      "macro_f1_mean": 0.6559431588326735,
+      "macro_f1_std": 0.12279338975447526,
+      "balanced_accuracy_mean": 0.659375,
+      "auc_mean": 0.705045138888889,
+      "accuracy_pooled": 0.659375,
+      "macro_f1_pooled": 0.6593607919149753,
+      "balanced_accuracy_pooled": 0.659375,
+      "auc_pooled": 0.7154203993055556
+    },
+    {
+      "classifier": "svm_rbf",
+      "n_subjects": 40,
+      "accuracy_mean": 0.6697916666666667,
+      "accuracy_std": 0.1130654120107577,
+      "macro_f1_mean": 0.6652331121870663,
+      "macro_f1_std": 0.1163400707682318,
+      "balanced_accuracy_mean": 0.6697916666666666,
+      "auc_mean": 0.7135659722222222,
+      "accuracy_pooled": 0.6697916666666667,
+      "macro_f1_pooled": 0.669748306798093,
+      "balanced_accuracy_pooled": 0.6697916666666667,
+      "auc_pooled": 0.7142392361111111
+    }
+  ],
+  "elapsed_seconds": 127.7
+}

@@ -94,6 +94,21 @@ LOSO. Основной набор признаков — 142 scale-free (relativ
 `rf/rf_oof_sam40.csv`, `rf/rf_oof_pooled.csv`,
 `rf/rf_feature_importance_{sam40,pooled}.csv`.
 
+## Within-subject Ivanitsky-style check
+
+- **SAM40**, 6-с окна с шагом 1 с, 14 каналов, 5–20 Гц, 329 признаков
+  (лог-мощности + 273 кросс-корреляции), leave-one-run-out, 40 человек:
+  logistic 0.668 accuracy / 0.718 AUC, RBF-SVM 0.670 / 0.714,
+  RandomForest 0.659 / 0.705.
+- **Mental rotation** (Hoffmann & Falkenstein, NEMAR nm001802), 19 здоровых,
+  rotation vs flanker, те же признаки/протокол по 90-с блокам:
+  logistic 0.790 / 0.834, RBF-SVM 0.764 / 0.829, RF 0.743 / 0.794.
+  В здоровом наборе нет арифметики; это отдельная проверка spatial-задачи,
+  не arithmetic-vs-rotation.
+
+Отчёты: `../within_subject_sam40/REPORT.md` и
+`../within_subject_mental_rotation/REPORT.md`.
+
 ## Ограничения
 
 - SAM 40 mirror — распознавание зеркальных изображений, а не mental rotation;

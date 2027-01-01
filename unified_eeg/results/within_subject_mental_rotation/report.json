@@ -1,0 +1,65 @@
+{
+  "protocol": {
+    "dataset": "Hoffmann & Falkenstein mental rotation (NEMAR nm001802)",
+    "task_contrast": "mental rotation vs flanker (no arithmetic in this source)",
+    "window_sec": 6.0,
+    "step_sec": 1.0,
+    "features": "14 Ivanitsky channels, 5-20 Hz; log band power + pairwise zero-lag Pearson cross-correlation",
+    "n_features": 329,
+    "source_window": "first 300 s shard per recording; three contiguous 90 s blocks",
+    "cv": "within-subject leave-one-block-out (3 folds); both tasks share the held-out block",
+    "classifiers": [
+      "random_forest",
+      "svm_rbf",
+      "logistic"
+    ],
+    "caveat": "The source has no arithmetic; this is a healthy mental-rotation check, not an arithmetic-vs-rotation replication."
+  },
+  "n_windows": 9690,
+  "n_subjects": 19,
+  "summary": [
+    {
+      "classifier": "logistic",
+      "n_subjects": 19,
+      "accuracy_mean": 0.7904024767801858,
+      "accuracy_std": 0.1464021573219519,
+      "macro_f1_mean": 0.7890421303835177,
+      "macro_f1_std": 0.14760256325510585,
+      "balanced_accuracy_mean": 0.7904024767801857,
+      "auc_mean": 0.833646168477711,
+      "accuracy_pooled": 0.7904024767801857,
+      "macro_f1_pooled": 0.7903653236859833,
+      "balanced_accuracy_pooled": 0.7904024767801858,
+      "auc_pooled": 0.8491583356497235
+    },
+    {
+      "classifier": "random_forest",
+      "n_subjects": 19,
+      "accuracy_mean": 0.7425180598555211,
+      "accuracy_std": 0.1694816141300324,
+      "macro_f1_mean": 0.7409936971691555,
+      "macro_f1_std": 0.17100304179317644,
+      "balanced_accuracy_mean": 0.7425180598555211,
+      "auc_mean": 0.7940484429065744,
+      "accuracy_pooled": 0.7425180598555211,
+      "macro_f1_pooled": 0.7425042356802046,
+      "balanced_accuracy_pooled": 0.7425180598555211,
+      "auc_pooled": 0.8243814599328406
+    },
+    {
+      "classifier": "svm_rbf",
+      "n_subjects": 19,
+      "accuracy_mean": 0.7635706914344684,
+      "accuracy_std": 0.1512366833983927,
+      "macro_f1_mean": 0.7628932107659235,
+      "macro_f1_std": 0.151649162482922,
+      "balanced_accuracy_mean": 0.7635706914344685,
+      "auc_mean": 0.8292061757623587,
+      "accuracy_pooled": 0.7635706914344685,
+      "macro_f1_pooled": 0.7634787969893635,
+      "balanced_accuracy_pooled": 0.7635706914344685,
+      "auc_pooled": 0.8398300887896303
+    }
+  ],
+  "elapsed_seconds": 262.5
+}
